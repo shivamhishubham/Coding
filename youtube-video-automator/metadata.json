@@ -1,0 +1,6 @@
+{
+  "name": "YouTube Video Automator",
+  "description": "An AI-powered SaaS platform that automatically generates engaging YouTube videos and Shorts from scripts and voiceovers with context-aware stock footage and subtitles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

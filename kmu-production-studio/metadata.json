@@ -1,0 +1,6 @@
+{
+  "name": "KMU Production Studio",
+  "description": "A robust production management platform for high-retention, faceless YouTube channels built on KMU niche blueprints. Features active Gemini ingestion, a simulated Prisma/PostgreSQL engine, automated script construction, and production pipelining.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

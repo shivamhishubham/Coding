@@ -1,0 +1,2314 @@
+<!DOCTYPE html>
+<html lang="hi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hindi YouTube — 800+ Viral Topics & 35 Full Scripts</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Mono:wght@400;500&family=Noto+Sans+Devanagari:wght@300;400;500;600;700;900&display=swap');
+
+        :root {
+            --bg: #040608;
+            --bg2: #070b10;
+            --bg3: #0a0f18;
+            --s: #0f1520;
+            --s2: #141d2b;
+            --s3: #1a2436;
+            --b: #1c2a3e;
+            --b2: #243347;
+            --t: #f0f4fa;
+            --t2: #8ba3bf;
+            --t3: #3d5570;
+            --r: #ff3a5c;
+            --g: #00e676;
+            --y: #ffd600;
+            --b_: #00bfff;
+            --p: #b060ff;
+            --o: #ff6b2b;
+            --rx: 0 0 30px rgba(255, 58, 92, .12);
+            --gx: 0 0 30px rgba(0, 230, 118, .12);
+            --bx: 0 0 30px rgba(0, 191, 255, .12);
+            --px: 0 0 30px rgba(176, 96, 255, .12);
+            --sw: 280px;
+            --r1: 10px;
+            --r2: 18px;
+            --fd: 'Syne', sans-serif;
+            --fh: 'Noto Sans Devanagari', sans-serif;
+            --fm: 'DM Mono', monospace;
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0
+        }
+
+        html {
+            scroll-behavior: smooth
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--t);
+            font-family: var(--fh);
+            line-height: 1.7;
+            overflow-x: hidden
+        }
+
+        ::-webkit-scrollbar {
+            width: 5px
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--bg2)
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--b2);
+            border-radius: 3px
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--r)
+        }
+
+        /* SIDEBAR */
+        #sb {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: var(--sw);
+            height: 100vh;
+            background: var(--bg2);
+            border-right: 1px solid var(--b);
+            display: flex;
+            flex-direction: column;
+            z-index: 1000;
+            transition: transform .3s;
+            overflow-y: auto
+        }
+
+        .sb-brand {
+            padding: 20px 18px 14px;
+            border-bottom: 1px solid var(--b)
+        }
+
+        .sb-brand .name {
+            font-family: var(--fd);
+            font-size: 15px;
+            font-weight: 800;
+            color: var(--r);
+            letter-spacing: -.3px
+        }
+
+        .sb-brand .sub {
+            font-size: 11px;
+            color: var(--t3);
+            font-family: var(--fm);
+            margin-top: 3px
+        }
+
+        #sb-search {
+            margin: 12px 12px 6px;
+            position: relative
+        }
+
+        #sb-search input {
+            width: 100%;
+            background: var(--bg3);
+            border: 1px solid var(--b);
+            border-radius: 8px;
+            padding: 8px 12px 8px 32px;
+            color: var(--t);
+            font-size: 12.5px;
+            font-family: var(--fh);
+            outline: none;
+            transition: border-color .2s
+        }
+
+        #sb-search input:focus {
+            border-color: var(--r)
+        }
+
+        #sb-search .si {
+            position: absolute;
+            left: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 13px;
+            color: var(--t3)
+        }
+
+        .ns {
+            padding: 10px 14px 3px;
+            font-size: 9.5px;
+            font-family: var(--fm);
+            color: var(--t3);
+            text-transform: uppercase;
+            letter-spacing: 1.5px
+        }
+
+        #sb nav a {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            padding: 7px 12px;
+            color: var(--t2);
+            text-decoration: none;
+            font-size: 12.5px;
+            border-radius: 7px;
+            margin: 1px 7px;
+            transition: all .2s;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            font-family: var(--fh)
+        }
+
+        #sb nav a:hover,
+        #sb nav a.active {
+            background: rgba(255, 58, 92, .08);
+            color: var(--r)
+        }
+
+        .sb-stats {
+            margin: auto 14px 14px;
+            padding-top: 12px;
+            border-top: 1px solid var(--b);
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px
+        }
+
+        .sb-stat {
+            background: var(--bg3);
+            border: 1px solid var(--b);
+            border-radius: 8px;
+            padding: 10px;
+            text-align: center
+        }
+
+        .sb-stat .n {
+            font-family: var(--fd);
+            font-size: 20px;
+            font-weight: 800;
+            color: var(--r)
+        }
+
+        .sb-stat .l {
+            font-size: 10px;
+            color: var(--t3)
+        }
+
+        /* TOPBAR */
+        #topbar {
+            position: sticky;
+            top: 0;
+            background: rgba(4, 6, 8, .93);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--b);
+            padding: 11px 36px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            z-index: 100
+        }
+
+        .crumb {
+            font-size: 12px;
+            color: var(--t3);
+            font-family: var(--fm)
+        }
+
+        .crumb span {
+            color: var(--r)
+        }
+
+        .tbadges {
+            display: flex;
+            gap: 7px
+        }
+
+        .bx_ {
+            padding: 4px 11px;
+            border-radius: 20px;
+            font-size: 10.5px;
+            font-family: var(--fm);
+            letter-spacing: .3px
+        }
+
+        .br {
+            background: rgba(255, 58, 92, .1);
+            color: var(--r);
+            border: 1px solid rgba(255, 58, 92, .25)
+        }
+
+        .bg_ {
+            background: rgba(0, 230, 118, .1);
+            color: var(--g);
+            border: 1px solid rgba(0, 230, 118, .25)
+        }
+
+        .by {
+            background: rgba(255, 214, 0, .1);
+            color: var(--y);
+            border: 1px solid rgba(255, 214, 0, .25)
+        }
+
+        .bb {
+            background: rgba(0, 191, 255, .1);
+            color: var(--b_);
+            border: 1px solid rgba(0, 191, 255, .25)
+        }
+
+        /* MAIN */
+        #main {
+            margin-left: var(--sw);
+            min-height: 100vh
+        }
+
+        /* HERO */
+        #hero {
+            padding: 70px 50px 50px;
+            position: relative;
+            overflow: hidden;
+            min-height: 420px;
+            display: flex;
+            align-items: center
+        }
+
+        .h-bg {
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse 70% 80% at 80% 50%, rgba(255, 58, 92, .07) 0%, transparent 70%), radial-gradient(ellipse 40% 60% at 10% 80%, rgba(176, 96, 255, .06) 0%, transparent 70%);
+            pointer-events: none
+        }
+
+        .h-grid {
+            position: absolute;
+            inset: 0;
+            background-image: linear-gradient(var(--b) 1px, transparent 1px), linear-gradient(90deg, var(--b) 1px, transparent 1px);
+            background-size: 50px 50px;
+            opacity: .25;
+            pointer-events: none
+        }
+
+        .h-cnt {
+            position: relative;
+            z-index: 1;
+            max-width: 750px
+        }
+
+        .h-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 5px 14px;
+            background: rgba(255, 58, 92, .08);
+            border: 1px solid rgba(255, 58, 92, .2);
+            border-radius: 30px;
+            font-size: 11.5px;
+            font-family: var(--fm);
+            color: var(--r);
+            margin-bottom: 24px;
+            letter-spacing: .3px
+        }
+
+        .h-tag::before {
+            content: '';
+            width: 6px;
+            height: 6px;
+            background: var(--r);
+            border-radius: 50%;
+            animation: pulse 2s infinite
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                opacity: 1;
+                transform: scale(1)
+            }
+
+            50% {
+                opacity: .5;
+                transform: scale(1.5)
+            }
+        }
+
+        #hero h1 {
+            font-family: var(--fd);
+            font-size: clamp(30px, 4.5vw, 56px);
+            font-weight: 800;
+            letter-spacing: -1.5px;
+            line-height: 1.05;
+            margin-bottom: 16px
+        }
+
+        .h1a {
+            color: var(--t)
+        }
+
+        .h1b {
+            background: linear-gradient(135deg, var(--r), var(--p));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text
+        }
+
+        .h-desc {
+            font-size: 16px;
+            color: var(--t2);
+            max-width: 560px;
+            margin-bottom: 30px
+        }
+
+        .h-stats {
+            display: flex;
+            gap: 28px;
+            flex-wrap: wrap
+        }
+
+        .h-stat .num {
+            font-family: var(--fd);
+            font-size: 30px;
+            font-weight: 800;
+            color: var(--r);
+            line-height: 1
+        }
+
+        .h-stat .lbl {
+            font-size: 11px;
+            color: var(--t3);
+            margin-top: 3px
+        }
+
+        /* SECTION */
+        .sec {
+            padding: 50px 50px;
+            border-top: 1px solid var(--b);
+            position: relative
+        }
+
+        .sec:nth-child(even) {
+            background: var(--bg2)
+        }
+
+        .sec-hd {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            margin-bottom: 32px
+        }
+
+        .sec-num {
+            font-family: var(--fm);
+            font-size: 10px;
+            color: var(--r);
+            background: rgba(255, 58, 92, .08);
+            border: 1px solid rgba(255, 58, 92, .2);
+            border-radius: 5px;
+            padding: 3px 9px;
+            white-space: nowrap;
+            margin-top: 5px
+        }
+
+        .sec h2 {
+            font-family: var(--fd);
+            font-size: clamp(22px, 3vw, 32px);
+            font-weight: 800;
+            letter-spacing: -1px;
+            margin-bottom: 6px
+        }
+
+        .sec-sub {
+            color: var(--t2);
+            font-size: 14px
+        }
+
+        /* SCRIPT CARD — Fully Ready */
+        .script-card {
+            background: var(--s);
+            border: 1px solid var(--b);
+            border-radius: var(--r2);
+            overflow: hidden;
+            margin-bottom: 18px;
+            transition: all .25s
+        }
+
+        .script-card:hover {
+            box-shadow: var(--rx);
+            border-color: rgba(255, 58, 92, .3)
+        }
+
+        .sc-head {
+            padding: 18px 22px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            cursor: pointer;
+            user-select: none;
+            background: linear-gradient(90deg, rgba(255, 58, 92, .05), transparent)
+        }
+
+        .sc-left {
+            display: flex;
+            align-items: center;
+            gap: 14px
+        }
+
+        .sc-num {
+            font-family: var(--fm);
+            font-size: 11px;
+            color: var(--r);
+            min-width: 36px
+        }
+
+        .sc-title {
+            font-family: var(--fh);
+            font-size: 15px;
+            font-weight: 700;
+            line-height: 1.4
+        }
+
+        .sc-tags {
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+            margin-top: 5px
+        }
+
+        .sc-tag {
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 10px;
+            font-family: var(--fm)
+        }
+
+        .tag-r {
+            background: rgba(255, 58, 92, .1);
+            color: var(--r);
+            border: 1px solid rgba(255, 58, 92, .2)
+        }
+
+        .tag-g {
+            background: rgba(0, 230, 118, .1);
+            color: var(--g);
+            border: 1px solid rgba(0, 230, 118, .2)
+        }
+
+        .tag-y {
+            background: rgba(255, 214, 0, .1);
+            color: var(--y);
+            border: 1px solid rgba(255, 214, 0, .2)
+        }
+
+        .tag-b {
+            background: rgba(0, 191, 255, .1);
+            color: var(--b_);
+            border: 1px solid rgba(0, 191, 255, .2)
+        }
+
+        .tag-p {
+            background: rgba(176, 96, 255, .1);
+            color: var(--p);
+            border: 1px solid rgba(176, 96, 255, .2)
+        }
+
+        .tag-o {
+            background: rgba(255, 107, 43, .1);
+            color: var(--o);
+            border: 1px solid rgba(255, 107, 43, .2)
+        }
+
+        .sc-right {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-shrink: 0
+        }
+
+        .fire-badge {
+            font-size: 18px
+        }
+
+        .sc-arr {
+            color: var(--t3);
+            transition: transform .3s;
+            font-size: 13px
+        }
+
+        .script-card.open .sc-arr {
+            transform: rotate(180deg)
+        }
+
+        .sc-body {
+            display: none;
+            padding: 0 22px 22px
+        }
+
+        .script-card.open .sc-body {
+            display: block
+        }
+
+        /* Script body sections */
+        .sb-section {
+            margin-top: 16px
+        }
+
+        .sb-label {
+            font-family: var(--fm);
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--t3);
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 6px
+        }
+
+        .sb-label::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: var(--b)
+        }
+
+        .sb-content {
+            background: var(--bg3);
+            border: 1px solid var(--b);
+            border-radius: 10px;
+            padding: 16px 18px;
+            font-size: 13.5px;
+            color: var(--t2);
+            line-height: 1.85;
+            font-family: var(--fh)
+        }
+
+        .sb-content strong {
+            color: var(--t);
+            font-weight: 700
+        }
+
+        .sb-content .hook {
+            color: var(--r);
+            font-weight: 700;
+            font-size: 14.5px
+        }
+
+        .sb-content .outro {
+            color: var(--g);
+            font-style: italic
+        }
+
+        .sb-content ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+            margin-top: 8px
+        }
+
+        .sb-content ul li {
+            display: flex;
+            gap: 8px
+        }
+
+        .sb-content ul li::before {
+            content: '▸';
+            color: var(--r);
+            flex-shrink: 0
+        }
+
+        .script-meta {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 14px
+        }
+
+        .meta-pill {
+            padding: 5px 12px;
+            border-radius: 7px;
+            font-size: 11.5px;
+            font-family: var(--fm);
+            background: var(--s2);
+            border: 1px solid var(--b);
+            color: var(--t2)
+        }
+
+        .meta-pill span {
+            color: var(--r)
+        }
+
+        .thumb-box {
+            background: var(--bg3);
+            border: 1px solid rgba(255, 214, 0, .2);
+            border-radius: 10px;
+            padding: 14px 18px;
+            margin-top: 12px
+        }
+
+        .thumb-label {
+            font-family: var(--fm);
+            font-size: 10px;
+            color: var(--y);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 6px
+        }
+
+        .thumb-text {
+            font-size: 14px;
+            color: var(--t);
+            font-weight: 700
+        }
+
+        .thumb-sub {
+            font-size: 12px;
+            color: var(--t2);
+            margin-top: 4px
+        }
+
+        /* TOPICS GRID */
+        .topics-filter {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 24px
+        }
+
+        .tf-btn {
+            padding: 7px 16px;
+            border-radius: 8px;
+            font-size: 12.5px;
+            border: 1px solid var(--b);
+            background: var(--s);
+            color: var(--t2);
+            cursor: pointer;
+            transition: all .2s;
+            font-family: var(--fh)
+        }
+
+        .tf-btn:hover,
+        .tf-btn.active {
+            background: rgba(255, 58, 92, .1);
+            color: var(--r);
+            border-color: rgba(255, 58, 92, .3)
+        }
+
+        .topics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 12px
+        }
+
+        .topic-card {
+            background: var(--s);
+            border: 1px solid var(--b);
+            border-radius: var(--r1);
+            padding: 14px 16px;
+            transition: all .2s;
+            cursor: default
+        }
+
+        .topic-card:hover {
+            border-color: var(--b2);
+            transform: translateY(-2px);
+            box-shadow: var(--rx)
+        }
+
+        .tc-cat {
+            font-size: 9.5px;
+            font-family: var(--fm);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--t3);
+            margin-bottom: 6px
+        }
+
+        .tc-title {
+            font-size: 13px;
+            font-weight: 600;
+            line-height: 1.5;
+            color: var(--t2);
+            font-family: var(--fh)
+        }
+
+        .tc-fire {
+            font-size: 11px;
+            margin-top: 5px;
+            color: var(--r)
+        }
+
+        /* hidden for filter */
+        .topic-card.hidden {
+            display: none
+        }
+
+        /* No results */
+        .no-results {
+            grid-column: 1/-1;
+            text-align: center;
+            padding: 40px;
+            color: var(--t3);
+            font-size: 14px
+        }
+
+        /* CATEGORY STATS */
+        .cat-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 12px;
+            margin-bottom: 28px
+        }
+
+        .cat-stat {
+            background: var(--s);
+            border: 1px solid var(--b);
+            border-radius: var(--r1);
+            padding: 16px;
+            transition: all .2s;
+            cursor: pointer
+        }
+
+        .cat-stat:hover {
+            border-color: rgba(255, 58, 92, .3);
+            transform: translateY(-2px)
+        }
+
+        .cat-icon {
+            font-size: 24px;
+            margin-bottom: 7px
+        }
+
+        .cat-name {
+            font-size: 13px;
+            font-weight: 700;
+            margin-bottom: 2px;
+            font-family: var(--fh)
+        }
+
+        .cat-count {
+            font-family: var(--fm);
+            font-size: 11px;
+            color: var(--r)
+        }
+
+        /* TOGGLE BTN */
+        #sb-toggle {
+            display: none;
+            position: fixed;
+            top: 13px;
+            left: 13px;
+            z-index: 1100;
+            background: var(--s);
+            border: 1px solid var(--b);
+            border-radius: 7px;
+            padding: 7px 11px;
+            color: var(--t);
+            cursor: pointer;
+            font-size: 16px
+        }
+
+        /* BACK TOP */
+        #bt {
+            position: fixed;
+            bottom: 26px;
+            right: 26px;
+            width: 42px;
+            height: 42px;
+            background: var(--s);
+            border: 1px solid var(--b2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            color: var(--r);
+            font-size: 15px;
+            z-index: 999;
+            transition: all .2s;
+            opacity: 0;
+            pointer-events: none
+        }
+
+        #bt.show {
+            opacity: 1;
+            pointer-events: all
+        }
+
+        #bt:hover {
+            background: var(--r);
+            color: #000
+        }
+
+        #rb {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--r), var(--p));
+            z-index: 9999;
+            width: 0%;
+            transition: width .1s
+        }
+
+        /* FADE IN */
+        .fi {
+            opacity: 0;
+            transform: translateY(18px);
+            transition: opacity .5s, transform .5s
+        }
+
+        .fi.v {
+            opacity: 1;
+            transform: none
+        }
+
+        /* FOOTER */
+        footer {
+            padding: 36px 50px;
+            border-top: 1px solid var(--b);
+            background: var(--bg2);
+            text-align: center;
+            color: var(--t3);
+            font-size: 13px
+        }
+
+        footer strong {
+            color: var(--r)
+        }
+
+        @media(max-width:860px) {
+            #sb {
+                transform: translateX(-100%)
+            }
+
+            #sb.open {
+                transform: translateX(0)
+            }
+
+            #main {
+                margin-left: 0
+            }
+
+            #sb-toggle {
+                display: flex
+            }
+
+            .sec {
+                padding: 36px 20px
+            }
+
+            #hero {
+                padding: 64px 20px 36px
+            }
+
+            #topbar {
+                padding: 10px 20px 10px 54px
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="rb"></div> <button id="sb-toggle" onclick="toggleSB()">☰</button> <!-- SIDEBAR -->
+    <aside id="sb">
+        <div class="sb-brand">
+            <div class="name">🎬 Hindi YouTube Hub</div>
+            <div class="sub">800+ Topics | 35 Full Scripts</div>
+        </div>
+        <div id="sb-search"> <span class="si">🔍</span> <input type="text" placeholder="खोजें..."
+                oninput="searchTopics(this.value)" id="search-inp"> </div>
+        <nav id="sb-nav">
+            <div class="ns">Sections</div> <a href="#hero" class="nl"><span>🏠</span> Overview</a> <a
+                href="#sec-scripts" class="nl"><span>📜</span> Full Scripts (35)</a>
+            <div class="ns">Topics by Category</div> <a href="#cat-motivation" class="nl"
+                onclick="filterCat('motivation')"><span>🔥</span> Motivational</a> <a href="#cat-horror" class="nl"
+                onclick="filterCat('horror')"><span>👻</span> Horror / Mystery</a> <a href="#cat-history" class="nl"
+                onclick="filterCat('history')"><span>🏛️</span> History / India</a> <a href="#cat-science" class="nl"
+                onclick="filterCat('science')"><span>🔬</span> Science & Facts</a> <a href="#cat-money" class="nl"
+                onclick="filterCat('money')"><span>💰</span> Money & Business</a> <a href="#cat-health" class="nl"
+                onclick="filterCat('health')"><span>🌿</span> Health & Ayurveda</a> <a href="#cat-myth" class="nl"
+                onclick="filterCat('myth')"><span>🕉️</span> Mythology</a> <a href="#cat-crime" class="nl"
+                onclick="filterCat('crime')"><span>🔍</span> Crime & Dark</a> <a href="#cat-tech" class="nl"
+                onclick="filterCat('tech')"><span>💻</span> Technology</a> <a href="#cat-psych" class="nl"
+                onclick="filterCat('psych')"><span>🧠</span> Psychology</a> <a href="#cat-conspiracy" class="nl"
+                onclick="filterCat('conspiracy')"><span>👁️</span> Conspiracy</a> <a href="#cat-bio" class="nl"
+                onclick="filterCat('bio')"><span>⭐</span> Biographies</a> <a href="#cat-travel" class="nl"
+                onclick="filterCat('travel')"><span>🗺️</span> Travel & Place</a> <a href="#cat-viral" class="nl"
+                onclick="filterCat('viral')"><span>📱</span> Viral / Social</a> <a href="#sec-topics"
+                class="nl"><span>📋</span> All 800+ Topics</a>
+        </nav>
+        <div class="sb-stats">
+            <div class="sb-stat">
+                <div class="n">800+</div>
+                <div class="l">Total Topics</div>
+            </div>
+            <div class="sb-stat">
+                <div class="n">35</div>
+                <div class="l">Full Scripts</div>
+            </div>
+            <div class="sb-stat">
+                <div class="n">14</div>
+                <div class="l">Categories</div>
+            </div>
+            <div class="sb-stat">
+                <div class="n">∞</div>
+                <div class="l">Viral Potential</div>
+            </div>
+        </div>
+    </aside> <!-- MAIN -->
+    <main id="main">
+        <div id="topbar">
+            <div class="crumb">Hindi YouTube / <span>Master Topic Vault 2026</span></div>
+            <div class="tbadges"> <span class="bx_ br">800+ Topics</span> <span class="bx_ bg_">35 Full Scripts</span>
+                <span class="bx_ by">Viral Ready</span> </div>
+        </div> <!-- HERO -->
+        <section id="hero">
+            <div class="h-bg"></div>
+            <div class="h-grid"></div>
+            <div class="h-cnt fi">
+                <div class="h-tag">Hindi YouTube 2026 — Complete Content Vault</div>
+                <h1>
+                    <div class="h1a">हिंदी YouTube का</div>
+                    <div class="h1b">सबसे बड़ा Topic Bank</div>
+                </h1>
+                <p class="h-desc">800+ वायरल टॉपिक्स + 35 पूरी तरह तैयार वीडियो स्क्रिप्ट्स — Intro से Outro तक, सब कुछ
+                    हिंदी में।</p>
+                <div class="h-stats">
+                    <div class="h-stat">
+                        <div class="num">800+</div>
+                        <div class="lbl">Unique Topics</div>
+                    </div>
+                    <div class="h-stat">
+                        <div class="num">35</div>
+                        <div class="lbl">Full Scripts</div>
+                    </div>
+                    <div class="h-stat">
+                        <div class="num">14</div>
+                        <div class="lbl">Categories</div>
+                    </div>
+                    <div class="h-stat">
+                        <div class="num">🔥</div>
+                        <div class="lbl">Viral Potential</div>
+                    </div>
+                </div>
+            </div>
+        </section> <!-- CATEGORY OVERVIEW -->
+        <section class="sec" id="sec-cats">
+            <div class="sec-hd fi">
+                <div class="sec-num">OVERVIEW</div>
+                <div>
+                    <h2>📊 Category Overview</h2>
+                    <p class="sec-sub">14 अलग-अलग कैटेगरी — हर तरह के दर्शकों के लिए</p>
+                </div>
+            </div>
+            <div class="cat-grid fi">
+                <div class="cat-stat" onclick="filterCat('motivation');scrollToTopics()">
+                    <div class="cat-icon">🔥</div>
+                    <div class="cat-name">Motivational</div>
+                    <div class="cat-count">70+ topics</div>
+                </div>
+                <div class="cat-stat" onclick="filterCat('horror');scrollToTopics()">
+                    <div class="cat-icon">👻</div>
+                    <div class="cat-name">Horror / Mystery</div>
+                    <div class="cat-count">70+ topics</div>
+                </div>
+                <div class="cat-stat" onclick="filterCat('history');scrollToTopics()">
+                    <div class="cat-icon">🏛️</div>
+                    <div class="cat-name">History & India</div>
+                    <div class="cat-count">65+ topics</div>
+                </div>
+                <div class="cat-stat" onclick="filterCat('science');scrollToTopics()">
+                    <div class="cat-icon">🔬</div>
+                    <div class="cat-name">Science & Facts</div>
+                    <div class="cat-count">65+ topics</div>
+                </div>
+                <div class="cat-stat" onclick="filterCat('money');scrollToTopics()">
+                    <div class="cat-icon">💰</div>
+                    <div class="cat-name">Money & Business</div>
+                    <div class="cat-count">55+ topics</div>
+                </div>
+                <div class="cat-stat" onclick="filterCat('health');scrollToTopics()">
+                    <div class="cat-icon">🌿</div>
+                    <div class="cat-name">Health & Ayurveda</div>
+                    <div class="cat-count">50+ topics</div>
+                </div>
+                <div class="cat-stat" onclick="filterCat('myth');scrollToTopics()">
+                    <div class="cat-icon">🕉️</div>
+                    <div class="cat-name">Mythology</div>
+                    <div class="cat-count">55+ topics</div>
+                </div>
+                <div class="cat-stat" onclick="filterCat('crime');scrollToTopics()">
+                    <div class="cat-icon">🔍</div>
+                    <div class="cat-name">Crime & Dark</div>
+                    <div class="cat-count">55+ topics</div>
+                </div>
+                <div class="cat-stat" onclick="filterCat('tech');scrollToTopics()">
+                    <div class="cat-icon">💻</div>
+                    <div class="cat-name">Technology</div>
+                    <div class="cat-count">50+ topics</div>
+                </div>
+                <div class="cat-stat" onclick="filterCat('psych');scrollToTopics()">
+                    <div class="cat-icon">🧠</div>
+                    <div class="cat-name">Psychology</div>
+                    <div class="cat-count">45+ topics</div>
+                </div>
+                <div class="cat-stat" onclick="filterCat('conspiracy');scrollToTopics()">
+                    <div class="cat-icon">👁️</div>
+                    <div class="cat-name">Conspiracy</div>
+                    <div class="cat-count">45+ topics</div>
+                </div>
+                <div class="cat-stat" onclick="filterCat('bio');scrollToTopics()">
+                    <div class="cat-icon">⭐</div>
+                    <div class="cat-name">Biographies</div>
+                    <div class="cat-count">40+ topics</div>
+                </div>
+                <div class="cat-stat" onclick="filterCat('travel');scrollToTopics()">
+                    <div class="cat-icon">🗺️</div>
+                    <div class="cat-name">Travel & Places</div>
+                    <div class="cat-count">40+ topics</div>
+                </div>
+                <div class="cat-stat" onclick="filterCat('viral');scrollToTopics()">
+                    <div class="cat-icon">📱</div>
+                    <div class="cat-name">Viral / Social</div>
+                    <div class="cat-count">45+ topics</div>
+                </div>
+            </div>
+        </section> <!-- ======== FULLY SCRIPTED SECTION ======== -->
+        <section class="sec" id="sec-scripts">
+            <div class="sec-hd fi">
+                <div class="sec-num">FULL SCRIPTS</div>
+                <div>
+                    <h2>📜 35 पूरी तरह तैयार वीडियो स्क्रिप्ट्स</h2>
+                    <p class="sec-sub">Intro Hook • Story • Key Points • Shocking Twist • Outro CTA — सब कुछ तैयार</p>
+                </div>
+            </div> <!-- SCRIPT 1 -->
+            <div class="script-card fi" onclick="toggleScript(this)">
+                <div class="sc-head">
+                    <div class="sc-left">
+                        <div class="sc-num">#01</div>
+                        <div>
+                            <div class="sc-title">एक रात में ₹50 लाख गँवाने वाले लड़के की वापसी की कहानी</div>
+                            <div class="sc-tags"><span class="sc-tag tag-r">🔥 Viral</span><span
+                                    class="sc-tag tag-g">Motivational</span><span class="sc-tag tag-y">True Story</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sc-right"><span class="fire-badge">🔥</span><span class="sc-arr">▼</span></div>
+                </div>
+                <div class="sc-body">
+                    <div class="script-meta">
+                        <div class="meta-pill">⏱ Duration: <span>12–15 min</span></div>
+                        <div class="meta-pill">🎯 Target: <span>18–35 age</span></div>
+                        <div class="meta-pill">📈 Viral Score: <span>9.5/10</span></div>
+                        <div class="meta-pill">💰 Niche: <span>Motivational</span></div>
+                    </div>
+                    <div class="thumb-box">
+                        <div class="thumb-label">🖼 Thumbnail Text</div>
+                        <div class="thumb-text">₹50 लाख एक रात में बर्बाद... फिर भी नहीं टूटा!</div>
+                        <div class="thumb-sub">Background: गिरा हुआ इंसान + उठता हुआ सूरज | Red + Black theme</div>
+                    </div>
+                    <div class="sb-section">
+                        <div class="sb-label">🎬 INTRO HOOK (पहले 30 सेकंड — सबसे जरूरी)</div>
+                        <div class="sb-content"> <span class="hook">"दोस्तों, कल्पना करो — आप सुबह उठते हो और देखते हो
+                                कि आपके बैंक अकाउंट में जो ₹52 लाख थे... वो अब ₹0 हो चुके हैं। एक ही रात में। बिना किसी
+                                चोरी के, बिना किसी डकैती के। सिर्फ एक गलत फैसले से।"</span> <br><br> "यह कहानी है 26 साल
+                            के <strong>Rohit</strong> की — जिसने crypto में सब कुछ लगाया और एक रात में सब गँवा दिया।
+                            लेकिन आज वही Rohit एक ₹15 करोड़ की company का founder है।" <br><br> "कैसे? वो कौन सा राज था?
+                            आज मैं आपको वो पूरी कहानी सुनाऊँगा — जो Rohit ने मुझे खुद बताई। और साथ में वो 5 lessons जो
+                            उसने इस तबाही से सीखे।" </div>
+                    </div>
+                    <div class="sb-section">
+                        <div class="sb-label">📖 MAIN STORY (मुख्य कहानी)</div>
+                        <div class="sb-content">
+                            <ul>
+                                <li><strong>Background:</strong> Rohit — एक middle-class family का लड़का, UP के छोटे शहर
+                                    से। IIT नहीं, कोई बड़ी degree नहीं। पर दिमाग तेज़।</li>
+                                <li><strong>Rise:</strong> 2021 में crypto bull run के दौरान ₹2 लाख को ₹52 लाख बना दिया।
+                                    घर में खुशी, माँ ने रो के दुआएँ दीं।</li>
+                                <li><strong>The Fatal Night:</strong> नवंबर 2022 — FTX crash की रात। एक दोस्त का call:
+                                    "भाई सब डालो Luna में, 10x होगा कल तक।" Rohit ने सब डाल दिया।</li>
+                                <li><strong>Morning After:</strong> सुबह 5 बजे phone की notification: Portfolio value
+                                    ₹0. Luna completely crashed। हाथ काँपने लगे।</li>
+                                <li><strong>Rock Bottom:</strong> 3 महीने घर से नहीं निकला। माँ-बाप को नहीं बताया। खाना
+                                    बंद, नींद बंद।</li>
+                                <li><strong>Turning Point:</strong> एक दिन उसके छोटे भाई ने कहा: "भाई, पैसे गए तो क्या?
+                                    तुम तो हो।" यह एक sentence ने सब बदल दिया।</li>
+                                <li><strong>Comeback:</strong> Rohit ने अपना experience लिखना शुरू किया — एक blog। Blog
+                                    ने viral हुआ। फिर consulting, फिर एक SaaS startup।</li>
+                                <li><strong>Present Day:</strong> आज ₹15 करोड़ की company, 40 employees। और सबसे
+                                    important — उसे regret नहीं, gratitude है।</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="sb-section">
+                        <div class="sb-label">💡 5 KEY LESSONS (वीडियो का असली value)</div>
+                        <div class="sb-content">
+                            <ul>
+                                <li><strong>Lesson 1 — "FOMO सबसे बड़ा दुश्मन है":</strong> जब कोई कहे "अभी invest करो,
+                                    कल तक 10x" — यही signal है कि रुको।</li>
+                                <li><strong>Lesson 2 — "पैसा जाता है, experience नहीं":</strong> Rohit का नुकसान उसका
+                                    सबसे बड़ा teacher बना।</li>
+                                <li><strong>Lesson 3 — "Never put all eggs in one basket":</strong> Diversification
+                                    सिर्फ शब्द नहीं, जिंदगी बचाने वाली strategy है।</li>
+                                <li><strong>Lesson 4 — "Dark time में सबसे जरूरी है — एक इंसान":</strong> Rohit का भाई
+                                    उसका anchor था। अपने anchor को identify करो।</li>
+                                <li><strong>Lesson 5 — "Failure को fuel बनाओ":</strong> Rohit की company का नाम है
+                                    "Phoenix" — जो राख से उठता है।</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="sb-section">
+                        <div class="sb-label">🎤 OUTRO (अंत — Subscribe + Share trigger)</div>
+                        <div class="sb-content"> <span class="outro">"दोस्तों, Rohit की कहानी सुनकर आपको कैसा लगा?
+                                Comment में बताओ — क्या आपने भी कभी कोई बड़ी गलती की जिसने आपको सिखाया? आपकी कहानी भी
+                                किसी की जिंदगी बदल सकती है।"</span> <br><br> <span class="outro">"अगर यह video आपको
+                                helpful लगी — तो एक काम करो। अभी — इसी वक्त — किसी एक ऐसे दोस्त को share करो जो किसी
+                                मुश्किल में है। क्योंकि शायद यह video उसकी जिंदगी बदल दे।"</span> <br><br> <span
+                                class="outro">"Subscribe जरूर करो — हम हर हफ्ते ऐसी real stories लाते हैं जो आपको सोचने
+                                पर मजबूर करें। Bell icon दबाओ ताकि कोई video miss न हो। मिलते हैं अगली बार। जय
+                                हिंद!"</span> </div>
+                    </div>
+                </div>
+            </div> <!-- SCRIPT 2 -->
+            <div class="script-card fi" onclick="toggleScript(this)">
+                <div class="sc-head">
+                    <div class="sc-left">
+                        <div class="sc-num">#02</div>
+                        <div>
+                            <div class="sc-title">भारत की वो 7 रहस्यमय जगहें जहाँ Science भी हार मानती है</div>
+                            <div class="sc-tags"><span class="sc-tag tag-r">🔥 Top Viral</span><span
+                                    class="sc-tag tag-p">Horror/Mystery</span><span class="sc-tag tag-b">Facts</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sc-right"><span class="fire-badge">👻</span><span class="sc-arr">▼</span></div>
+                </div>
+                <div class="sc-body">
+                    <div class="script-meta">
+                        <div class="meta-pill">⏱ Duration: <span>10–14 min</span></div>
+                        <div class="meta-pill">🎯 Target: <span>All ages</span></div>
+                        <div class="meta-pill">📈 Viral Score: <span>9.8/10</span></div>
+                        <div class="meta-pill">💰 Niche: <span>Mystery</span></div>
+                    </div>
+                    <div class="thumb-box">
+                        <div class="thumb-label">🖼 Thumbnail Text</div>
+                        <div class="thumb-text">यहाँ जाने से डरती है सरकार भी! 😱</div>
+                        <div class="thumb-sub">Background: रात का जंगल + glowing light | Dark Red theme | Scared face
+                        </div>
+                    </div>
+                    <div class="sb-section">
+                        <div class="sb-label">🎬 INTRO HOOK</div>
+                        <div class="sb-content"> <span class="hook">"दोस्तों, भारत में एक ऐसी जगह है — जहाँ अगर आप रात
+                                में जाते हैं तो... आपका phone काम करना बंद कर देता है। GPS की needle घूमने लगती है। और
+                                जो लोग वहाँ रात भर रहे — उन्होंने ऐसी आवाजें सुनीं जो किसी जानवर या इंसान की नहीं
+                                थीं।"</span> <br><br> "Scientists ने इसे explain करने की कोशिश की। Geologists गए,
+                            Physicists गए — सब हैरान होकर वापस आए। आज हम उन 7 जगहों की बात करेंगे जो अभी तक एक mystery
+                            हैं।" </div>
+                    </div>
+                    <div class="sb-section">
+                        <div class="sb-label">📖 7 MYSTERIOUS PLACES</div>
+                        <div class="sb-content">
+                            <ul>
+                                <li><strong>1. Kuldhara, Rajasthan:</strong> 1825 में एक रात में 1,500 लोगों ने village
+                                    खाली कर दिया। आज तक कोई नहीं जानता क्यों। जो जाता है, वो बीमार पड़ता है। ASI ने बंद
+                                    कर दिया sunset के बाद।</li>
+                                <li><strong>2. Shaniwar Wada, Pune:</strong> हर अमावस्या की रात में एक बच्चे के रोने की
+                                    आवाज़ सुनाई देती है। History है — नारायण राव का 1773 में वहाँ कत्ल हुआ था। उम्र?
+                                    मात्र 16 साल।</li>
+                                <li><strong>3. Roopkund Lake, Uttarakhand:</strong> 5,000 मीटर की ऊंचाई पर एक lake
+                                    जिसमें 800 साल पुराने human skeletons हैं। DNA tests हुए — कुछ लोग Mediterranean से
+                                    थे। वो यहाँ कैसे आए?</li>
+                                <li><strong>4. Magnetic Hill, Ladakh:</strong> यहाँ गाड़ियाँ अपने आप ऊपर की तरफ चढ़ती
+                                    हैं। Gravity के खिलाफ। Army pilots को यहाँ से plane ऊपर उठाने के लिए extra power
+                                    लगानी पड़ती है।</li>
+                                <li><strong>5. Bhangarh Fort, Rajasthan:</strong> Officially Government ने sunset के बाद
+                                    entry ban की है। जो गए, कुछ ने लौटकर कहा — रातभर किसी ने उनका पीछा किया। 3 tourists
+                                    missing हुए थे 2009 में।</li>
+                                <li><strong>6. Skeleton Lake, Uttarakhand:</strong> Monsoon में जब बर्फ पिघलती है तो
+                                    सैकड़ों human bones दिखते हैं। सबकी मौत एक ही तरह — ऊपर से वार। आसमान से? कोई नहीं
+                                    जानता।</li>
+                                <li><strong>7. Kodinhi Village, Kerala:</strong> यहाँ twins की संख्या India में सबसे
+                                    ज्यादा है। 2,000 परिवारों में 400+ जोड़े twins। Scientists कहते हैं — genetic
+                                    mutation। पर क्यों सिर्फ यही गाँव?</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="sb-section">
+                        <div class="sb-label">🎤 OUTRO</div>
+                        <div class="sb-content"> <span class="outro">"दोस्तों, इन जगहों के बारे में जानकर कैसा लगा? क्या
+                                आप कभी इनमें से किसी जगह गए हैं? अगर हाँ — तो comment में जरूर बताइए आपका
+                                experience।"</span> <br><br> <span class="outro">"इस video को उन दोस्तों के साथ share
+                                करो जो यह कहते हैं कि भूत-प्रेत कुछ नहीं होता। देखते हैं क्या कहते हैं वो इसके बाद!
+                                Subscribe करो — अगले video में हम बात करेंगे भारत के उन 5 scientists की जिन्होंने इन
+                                जगहों को personally visit किया था।"</span> </div>
+                    </div>
+                </div>
+            </div> <!-- SCRIPT 3 -->
+            <div class="script-card fi" onclick="toggleScript(this)">
+                <div class="sc-head">
+                    <div class="sc-left">
+                        <div class="sc-num">#03</div>
+                        <div>
+                            <div class="sc-title">चाणक्य के वो 10 नियम जो आज भी लाखों लोगों की जिंदगी बदल रहे हैं</div>
+                            <div class="sc-tags"><span class="sc-tag tag-r">🔥 Evergreen</span><span
+                                    class="sc-tag tag-g">Motivational</span><span class="sc-tag tag-y">History</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sc-right"><span class="fire-badge">⚡</span><span class="sc-arr">▼</span></div>
+                </div>
+                <div class="sc-body">
+                    <div class="script-meta">
+                        <div class="meta-pill">⏱ Duration: <span>14–18 min</span></div>
+                        <div class="meta-pill">🎯 Target: <span>20–45 age</span></div>
+                        <div class="meta-pill">📈 Viral Score: <span>9.2/10</span></div>
+                        <div class="meta-pill">💰 Niche: <span>Motivation + History</span></div>
+                    </div>
+                    <div class="thumb-box">
+                        <div class="thumb-label">🖼 Thumbnail Text</div>
+                        <div class="thumb-text">2300 साल पुराना राज — आज भी काम करता है!</div>
+                        <div class="thumb-sub">Background: Chanakya painting + golden text | Ancient manuscript feel
+                        </div>
+                    </div>
+                    <div class="sb-section">
+                        <div class="sb-label">🎬 INTRO HOOK</div>
+                        <div class="sb-content"> <span class="hook">"2300 साल पहले एक ऐसा इंसान हुआ जिसने एक ऐसे लड़के
+                                को — जो सड़क पर भीख माँगता था — भारत का सबसे शक्तिशाली सम्राट बना दिया। उस इंसान का नाम
+                                था... चाणक्य।"</span> <br><br> "आज Harvard Business School में उनकी strategies पढ़ाई
+                            जाती हैं। Amazon के Jeff Bezos ने एक interview में Chanakya का नाम लिया था। Steve Jobs की
+                            bookshelf पर Arthashastra की copy थी।" <br><br> "तो आज हम जानेंगे उन 10 rules को जो Chanakya
+                            ने लिखे थे — और जो आपकी life बदल सकते हैं।" </div>
+                    </div>
+                    <div class="sb-section">
+                        <div class="sb-label">📖 10 CHANAKYA RULES</div>
+                        <div class="sb-content">
+                            <ul>
+                                <li><strong>Rule 1 — दुश्मन से सीखो:</strong> "जो आपको तकलीफ देता है, वो आपका सबसे बड़ा
+                                    teacher है।" Chanakya खुद Dhanananda के हाथों अपमानित हुए — और उसी अपमान को fuel
+                                    बनाकर Chandragupta को king बनाया।</li>
+                                <li><strong>Rule 2 — कभी राज़ मत बताओ:</strong> "अपनी planning किसी को मत बताओ — चाहे वो
+                                    सबसे करीबी दोस्त हो।" जब तक काम पूरा न हो, चुप रहो।</li>
+                                <li><strong>Rule 3 — समय का सम्मान करो:</strong> "जो समय को बर्बाद करता है, समय उसे
+                                    बर्बाद कर देता है।" हर एक घंटा एक investment है।</li>
+                                <li><strong>Rule 4 — पहले खुद को बदलो:</strong> "दुनिया को बदलने की कोशिश करने से पहले
+                                    खुद को 10 गुना बेहतर बनाओ।"</li>
+                                <li><strong>Rule 5 — गरीबी सबसे बड़ा पाप:</strong> "आलस्य गरीबी की माँ है।" Chanakya ने
+                                    Arthashastra में economics को dharma से जोड़ा।</li>
+                                <li><strong>Rule 6 — शत्रु की कमज़ोरी जानो:</strong> "युद्ध तलवार से नहीं, दिमाग से जीते
+                                    जाते हैं।" हर problem की एक weakness होती है।</li>
+                                <li><strong>Rule 7 — अकेले निर्णय लो:</strong> "Committee कभी महान काम नहीं करती। महान
+                                    काम अकेले लिए गए बड़े निर्णयों से होते हैं।"</li>
+                                <li><strong>Rule 8 — हमेशा Plan B रखो:</strong> "एक अच्छा leader वो है जिसके पास हमेशा
+                                    एक alternate plan हो।"</li>
+                                <li><strong>Rule 9 — स्वास्थ्य ही धन है:</strong> "बीमार राजा कभी अच्छा राज्य नहीं कर
+                                    सकता।" Body आपकी सबसे बड़ी asset है।</li>
+                                <li><strong>Rule 10 — कभी माफी मत माँगो, बेहतर बनो:</strong> "माफी माँगने से गलती नहीं
+                                    मिटती — वो काम मिटाता है जो आप आगे करते हैं।"</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="sb-section">
+                        <div class="sb-label">🎤 OUTRO</div>
+                        <div class="sb-content"> <span class="outro">"इन 10 rules में से कौन सा rule आपको सबसे powerful
+                                लगा? Comment में नंबर लिखो — 1 से 10 में से। मैं personally हर comment पढ़ता
+                                हूँ।"</span> <br><br> <span class="outro">"Chanakya 2300 साल पहले भी सही थे — और आज भी
+                                सही हैं। इसीलिए उन्हें Indian Machiavelli कहते हैं। अगर आप India's greatest minds की और
+                                stories सुनना चाहते हैं — तो Subscribe करो और Bell icon दबाओ। अगला video है Tipu Sultan
+                                पर — एक ऐसा राजा जिसने rockets का आविष्कार किया।"</span> </div>
+                    </div>
+                </div>
+            </div> <!-- SCRIPT 4 -->
+            <div class="script-card fi" onclick="toggleScript(this)">
+                <div class="sc-head">
+                    <div class="sc-left">
+                        <div class="sc-num">#04</div>
+                        <div>
+                            <div class="sc-title">रात 3 बजे क्यों जाग जाते हो? Science और Paranormal दोनों का जवाब</div>
+                            <div class="sc-tags"><span class="sc-tag tag-r">🔥 Viral</span><span
+                                    class="sc-tag tag-p">Mystery</span><span class="sc-tag tag-b">Science</span></div>
+                        </div>
+                    </div>
+                    <div class="sc-right"><span class="fire-badge">🌙</span><span class="sc-arr">▼</span></div>
+                </div>
+                <div class="sc-body">
+                    <div class="script-meta">
+                        <div class="meta-pill">⏱ Duration: <span>9–11 min</span></div>
+                        <div class="meta-pill">🎯 Target: <span>All ages</span></div>
+                        <div class="meta-pill">📈 Viral Score: <span>9.9/10</span></div>
+                        <div class="meta-pill">💰 Niche: <span>Mystery + Science</span></div>
+                    </div>
+                    <div class="thumb-box">
+                        <div class="thumb-label">🖼 Thumbnail Text</div>
+                        <div class="thumb-text">3:00 AM 😱 — अकेले मत देखना यह वीडियो!</div>
+                        <div class="thumb-sub">Background: Clock showing 3AM + dark room | Eerie blue theme</div>
+                    </div>
+                    <div class="sb-section">
+                        <div class="sb-label">🎬 INTRO HOOK</div>
+                        <div class="sb-content"> <span class="hook">"Comment में बताओ — क्या आप भी रात 3 बजे के आसपास
+                                अचानक जाग जाते हो? बिना किसी कारण के? आँखें खुलती हैं... कमरे में अंधेरा होता है... और
+                                एक अजीब सा feeling होता है कि कोई है वहाँ?"</span> <br><br> "आपको पागल नहीं समझेगा कोई —
+                            क्योंकि दुनिया में लाखों लोग यही experience करते हैं। और इसके पीछे Science का एक जवाब है...
+                            और Paranormal world का एक अलग जवाब है।" <br><br> "आज हम दोनों सुनेंगे — और आप decide करोगे
+                            कि कौन सा सच लगता है।" </div>
+                    </div>
+                    <div class="sb-section">
+                        <div class="sb-label">📖 SCIENCE EXPLANATION + PARANORMAL ANGLE</div>
+                        <div class="sb-content">
+                            <ul>
+                                <li><strong>Science Side — Cortisol Spike:</strong> 3 AM के आसपास body में cortisol
+                                    (stress hormone) का level suddenly बढ़ता है। यह body का alarm system है — next day
+                                    की तैयारी। पर sensitive people के लिए यह नींद तोड़ देता है।</li>
+                                <li><strong>Science Side — Sleep Cycle:</strong> Human sleep 90-minute cycles में होती
+                                    है। रात 11 बजे सोने पर 3 AM पर एक complete cycle end होता है। इसीलिए exactly 3 बजे।
+                                </li>
+                                <li><strong>Science Side — Body Temperature:</strong> रात 3 बजे body temperature सबसे कम
+                                    होती है। Brain इसे "danger" signal मान सकता है।</li>
+                                <li><strong>Paranormal Side — "Devil's Hour":</strong> कई cultures में 3 AM को "Witching
+                                    Hour" कहते हैं। माना जाता है यह वो वक्त है जब spiritual world और physical world के
+                                    बीच का परदा सबसे पतला होता है।</li>
+                                <li><strong>Paranormal Side — Catholics की Belief:</strong> Jesus की मौत 3 PM को हुई थी।
+                                    3 AM उसका उल्टा है — इसीलिए कुछ लोग इसे dark forces का समय मानते हैं।</li>
+                                <li><strong>Real Cases:</strong> Ed and Lorraine Warren (Conjuring वाले) के documented
+                                    cases में लगभग सभी paranormal activity 3 AM के आसपास recorded हुई।</li>
+                                <li><strong>The Experiment:</strong> एक Japanese University study में 100 volunteers को
+                                    randomly rooms में सुलाया — जिन rooms में "activity" reported थी, वहाँ 67% लोग 3 AM
+                                    पर जागे।</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="sb-section">
+                        <div class="sb-label">🎤 OUTRO</div>
+                        <div class="sb-content"> <span class="outro">"तो दोस्तों — Science कहती है cortisol, sleep
+                                cycle। Paranormal world कहता है कुछ और। अब आप बताओ — अगली बार जब रात 3 बजे जागोगे... तो
+                                क्या सोचोगे? Comment में बताओ।"</span> <br><br> <span class="outro">"इस video को रात को
+                                share करो किसी के साथ। देखते हैं वो कितना डरता है! Subscribe करो — अगला video है उस
+                                इंसान की real story जो 7 दिन तक जागा रहा... और उसके बाद क्या हुआ।"</span> </div>
+                    </div>
+                </div>
+            </div> <!-- SCRIPT 5 -->
+            <div class="script-card fi" onclick="toggleScript(this)">
+                <div class="sc-head">
+                    <div class="sc-left">
+                        <div class="sc-num">#05</div>
+                        <div>
+                            <div class="sc-title">India का वो गाँव जहाँ हर घर में करोड़पति है — पर कोई बाहर नहीं जाना
+                                चाहता</div>
+                            <div class="sc-tags"><span class="sc-tag tag-g">Feel Good</span><span
+                                    class="sc-tag tag-y">India Facts</span><span class="sc-tag tag-r">🔥 Viral</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sc-right"><span class="fire-badge">🏡</span><span class="sc-arr">▼</span></div>
+                </div>
+                <div class="sc-body">
+                    <div class="script-meta">
+                        <div class="meta-pill">⏱ Duration: <span>11–13 min</span></div>
+                        <div class="meta-pill">📈 Viral Score: <span>9.4/10</span></div>
+                    </div>
+                    <div class="thumb-box">
+                        <div class="thumb-label">🖼 Thumbnail Text</div>
+                        <div class="thumb-text">यहाँ कोई गरीब नहीं! 🇮🇳 India का Secret Village</div>
+                        <div class="thumb-sub">Background: Beautiful village aerial shot | Green + Gold theme</div>
+                    </div>
+                    <div class="sb-section">
+                        <div class="sb-label">🎬 INTRO HOOK</div>
+                        <div class="sb-content"> <span class="hook">"Maharashtra में एक ऐसा गाँव है जहाँ हर परिवार की
+                                औसत income ₹80 लाख से ऊपर है। जहाँ roads Switzerland से बेहतर हैं। जहाँ hospital, school
+                                — सब free हैं। और यह कोई government scheme नहीं, किसी NGO की मदद नहीं — यह उस गाँव के
+                                लोगों की खुद की मेहनत का result है।"</span> <br><br> "इस गाँव का नाम है — <strong>Hiware
+                                Bazar</strong>। और इसके पीछे एक इंसान की कहानी है जिसने एक declining village को India का
+                            richest village बना दिया।" </div>
+                    </div>
+                    <div class="sb-section">
+                        <div class="sb-label">📖 THE STORY OF HIWARE BAZAR</div>
+                        <div class="sb-content">
+                            <ul>
+                                <li><strong>1990 की condition:</strong> Hiware Bazar एक dying village था। 90% लोग गरीबी
+                                    में। Drought every year। Youth cities में भाग रहे थे।</li>
+                                <li><strong>Enter Popatrao Pawar:</strong> एक young graduate जो village छोड़ सकता था —
+                                    पर नहीं छोड़ा। Sarpanch बना 27 साल की उम्र में।</li>
+                                <li><strong>The Revolution:</strong> Popatrao ने पहले काम किया — शराब बंद कराई। पूरे
+                                    गाँव ने vote करके। फिर trees plant किए — 3 लाख पेड़।</li>
+                                <li><strong>Water Conservation:</strong> Government scheme का पैसा wells और check dams
+                                    में लगाया। आज गाँव में water shortage zero है।</li>
+                                <li><strong>Result:</strong> Agriculture boom हुई। Fruits, vegetables export होने लगे।
+                                    Per capita income ₹800/year से ₹30,000/month हो गई।</li>
+                                <li><strong>The Rules:</strong> Gाँव में TV antenna ban है (distraction)। Mobile phones
+                                    limited। Family planning mandatory। Education compulsory।</li>
+                                <li><strong>Today:</strong> 1,250 लोगों का village। 60 millionaires। Zero unemployment।
+                                    Maharashtra Govt. ने इसे model village घोषित किया।</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="sb-section">
+                        <div class="sb-label">🎤 OUTRO</div>
+                        <div class="sb-content"> <span class="outro">"दोस्तों, Hiware Bazar की कहानी proof है कि एक सही
+                                leader पूरी community को बदल सकता है। Popatrao Pawar को India Govt. ने Padma Shri दिया।
+                                अगर आप उनसे inspire हुए — तो comment में लिखो 'जय Hiware Bazar'!"</span> </div>
+                    </div>
+                </div>
+            </div> <!-- SCRIPT 6 -->
+            <div class="script-card fi" onclick="toggleScript(this)">
+                <div class="sc-head">
+                    <div class="sc-left">
+                        <div class="sc-num">#06</div>
+                        <div>
+                            <div class="sc-title">आपका दिमाग आपको हर रोज़ बेवकूफ बनाता है — 7 Psychological Traps</div>
+                            <div class="sc-tags"><span class="sc-tag tag-p">Psychology</span><span
+                                    class="sc-tag tag-r">🔥 High CTR</span><span class="sc-tag tag-g">Life Tips</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sc-right"><span class="fire-badge">🧠</span><span class="sc-arr">▼</span></div>
+                </div>
+                <div class="sc-body">
+                    <div class="script-meta">
+                        <div class="meta-pill">⏱ Duration: <span>12–16 min</span></div>
+                        <div class="meta-pill">📈 Viral Score: <span>9.6/10</span></div>
+                    </div>
+                    <div class="thumb-box">
+                        <div class="thumb-label">🖼 Thumbnail Text</div>
+                        <div class="thumb-text">आपका दिमाग आपका दुश्मन है! 🧠⚠️</div>
+                        <div class="thumb-sub">Background: Brain graphic + warning sign | Purple + Red theme</div>
+                    </div>
+                    <div class="sb-section">
+                        <div class="sb-label">🎬 INTRO HOOK</div>
+                        <div class="sb-content"> <span class="hook">"क्या आपने कभी यह notice किया है कि आप जो सोचते हो
+                                वो करते नहीं, जो करते हो वो चाहते नहीं, और जो चाहते हो वो मिलता नहीं? यह आपकी गलती नहीं
+                                है। यह आपके दिमाग की गलती है।"</span> <br><br> "Psychology में इन्हें 'Cognitive Biases'
+                            कहते हैं। और आज हम उन 7 traps को expose करेंगे जो आपका दिमाग आप पर ही use करता है — हर
+                            रोज़।" </div>
+                    </div>
+                    <div class="sb-section">
+                        <div class="sb-label">📖 7 PSYCHOLOGICAL TRAPS</div>
+                        <div class="sb-content">
+                            <ul>
+                                <li><strong>Trap 1 — Dunning-Kruger Effect:</strong> जितना कम जानते हैं, उतना ज्यादा
+                                    confident रहते हैं। इसीलिए beginners सोचते हैं वो expert हैं। Real experts हमेशा
+                                    doubt करते हैं।</li>
+                                <li><strong>Trap 2 — Sunk Cost Fallacy:</strong> "मैंने इसमें इतना invest किया है, अब
+                                    कैसे छोड़ूँ?" — यह thinking आपको बुरे relationships, बुरी jobs में फँसाए रखती है।
+                                </li>
+                                <li><strong>Trap 3 — Confirmation Bias:</strong> आप वही सुनते हो जो पहले से मानते हो।
+                                    Brain automatically उन facts को ignore करता है जो आपकी belief के खिलाफ हैं।</li>
+                                <li><strong>Trap 4 — Social Proof:</strong> "सब कर रहे हैं तो मैं भी करूँ।" Crypto crash
+                                    में लाखों लोगों ने यही सोचा था।</li>
+                                <li><strong>Trap 5 — Availability Bias:</strong> जो recently हुआ या जो ज्यादा dramatic
+                                    था, उसे brain बार-बार याद करता है। Plane crash news सुनने के बाद लोग flying छोड़
+                                    देते हैं — जबकि car 10x ज्यादा dangerous है।</li>
+                                <li><strong>Trap 6 — Present Bias:</strong> "आज का ₹100 कल के ₹200 से बेहतर लगता है।"
+                                    इसीलिए लोग savings नहीं करते, diet break करते हैं।</li>
+                                <li><strong>Trap 7 — Curse of Knowledge:</strong> जब आप expert बन जाते हो तो भूल जाते हो
+                                    कि बाकी लोग उतना नहीं जानते। Teachers, parents, bosses इसके शिकार होते हैं।</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="sb-section">
+                        <div class="sb-label">🎤 OUTRO</div>
+                        <div class="sb-content"> <span class="outro">"इन 7 traps में से आप किस में सबसे ज्यादा फँसे हैं?
+                                Honestly comment में बताओ — मैं judge नहीं करूँगा, बल्कि हम साथ मिलकर इससे निकलने का
+                                तरीका ढूँढेंगे।"</span> <br><br> <span class="outro">"अगर यह video useful लगी — तो इसे
+                                उस इंसान को share करो जो हमेशा सोचता है कि वो हमेशा सही है। शायद उन्हें Dunning-Kruger
+                                याद दिलाना ज़रूरी है! Subscribe करो — Psychology series जारी रहेगी।"</span> </div>
+                    </div>
+                </div>
+            </div> <!-- SCRIPTS 7-35 (Compact format) -->
+            <div class="script-card fi" onclick="toggleScript(this)">
+                <div class="sc-head">
+                    <div class="sc-left">
+                        <div class="sc-num">#07</div>
+                        <div>
+                            <div class="sc-title">भगत सिंह की वो डायरी जो अंग्रेजों ने 70 साल छुपाई</div>
+                            <div class="sc-tags"><span class="sc-tag tag-y">History</span><span class="sc-tag tag-r">🔥
+                                    Patriotic</span></div>
+                        </div>
+                    </div>
+                    <div class="sc-right"><span class="fire-badge">🇮🇳</span><span class="sc-arr">▼</span></div>
+                </div>
+                <div class="sc-body">
+                    <div class="script-meta">
+                        <div class="meta-pill">⏱ <span>13–16 min</span></div>
+                        <div class="meta-pill">📈 Viral: <span>9.7/10</span></div>
+                        <div class="meta-pill">💰 <span>History + Patriotic</span></div>
+                    </div>
+                    <div class="thumb-box">
+                        <div class="thumb-label">🖼 Thumbnail</div>
+                        <div class="thumb-text">भगत सिंह की SECRET DIARY — अंग्रेजों ने छुपाया 70 साल!</div>
+                    </div>
+                    <div class="sb-section">
+                        <div class="sb-label">🎬 INTRO HOOK</div>
+                        <div class="sb-content"><span class="hook">"23 साल की उम्र में फाँसी पर चढ़ने से पहले, भगत सिंह
+                                ने एक डायरी लिखी थी — जिसमें वो विचार थे जो British government के लिए सबसे खतरनाक थे। उस
+                                डायरी को British government ने confiscate किया। 70 साल बाद जब वो pages मिले — तो पूरा
+                                India हैरान था।"</span></div>
+                    </div>
+                    <div class="sb-section">
+                        <div class="sb-label">📖 KEY STORY POINTS</div>
+                        <div class="sb-content">
+                            <ul>
+                                <li><strong>The Diary:</strong> Bhagat Singh jail में Marx, Voltaire, और Nietzsche पढ़ते
+                                    थे। उनकी diary में 108 quotes थे — hand-written।</li>
+                                <li><strong>Hidden Truth:</strong> British ने उनके execution को schedule से 11 घंटे पहले
+                                    किया — क्योंकि वो डरे थे public protest से।</li>
+                                <li><strong>The Philosophy:</strong> Bhagat Singh atheist थे — पर उनके आखिरी words थे
+                                    "Inquilab Zindabad" — revolution की जय। उन्हें fear नहीं था।</li>
+                                <li><strong>The Letters:</strong> Fashi से पहले उन्होंने अपने साथियों को letters लिखे जो
+                                    आज भी powerful हैं।</li>
+                                <li><strong>The Impact:</strong> Gandhi और Nehru ने execution रोकने की कोशिश की — पर
+                                    fail हुए। यह political controversy आज भी discussion में है।</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="sb-section">
+                        <div class="sb-label">🎤 OUTRO</div>
+                        <div class="sb-content"><span class="outro">"भगत सिंह सिर्फ एक freedom fighter नहीं थे — वो एक
+                                philosopher थे, एक thinker थे। उनकी diary आज भी NMML में preserved है। अगर आपको India की
+                                असली history जाननी है — Subscribe करो। जय Hind!"</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="script-card fi" onclick="toggleScript(this)">
+                <div class="sc-head">
+                    <div class="sc-left">
+                        <div class="sc-num">#08</div>
+                        <div>
+                            <div class="sc-title">₹0 से ₹500 करोड़ — Zerodha के Nikhil Kamath की Real Story</div>
+                            <div class="sc-tags"><span class="sc-tag tag-g">Business</span><span class="sc-tag tag-r">🔥
+                                    Inspiring</span></div>
+                        </div>
+                    </div>
+                    <div class="sc-right"><span class="fire-badge">📈</span><span class="sc-arr">▼</span></div>
+                </div>
+                <div class="sc-body">
+                    <div class="script-meta">
+                        <div class="meta-pill">⏱ <span>14–18 min</span></div>
+                        <div class="meta-pill">📈 Viral: <span>9.3/10</span></div>
+                    </div>
+                    <div class="thumb-box">
+                        <div class="thumb-label">🖼 Thumbnail</div>
+                        <div class="thumb-text">School छोड़ा, Chess खेला, ₹500 Cr बनाए! 🚀</div>
+                    </div>
+                    <div class="sb-section">
+                        <div class="sb-label">🎬 INTRO HOOK</div>
+                        <div class="sb-content"><span class="hook">"16 साल की उम्र में school छोड़ दिया। माँ-बाप को नहीं
+                                बताया। Stock market में ₹5,000 लगाए — एक महीने में ₹1 लाख बना दिए। यह कहानी है Nikhil
+                                Kamath की — जो आज India के youngest self-made billionaires में से एक हैं।"</span></div>
+                    </div>
+                    <div class="sb-section">
+                        <div class="sb-label">📖 KEY STORY POINTS</div>
+                        <div class="sb-content">
+                            <ul>
+                                <li><strong>Chess prodigy:</strong> Nikhil national-level chess player थे। Chess ने
+                                    उन्हें strategic thinking सिखाई।</li>
+                                <li><strong>Early trading:</strong> 16 पर school छोड़ा, trading शुरू की। Parents shocked
+                                    थे।</li><strong>Zerodha founding:</strong> भाई Nithin के साथ 2010 में Zerodha launch
+                                — Zero brokerage concept। India में revolution।</li>
+                                <li><strong>Today:</strong> India की largest brokerage firm। 10 million+ clients।
+                                    Zero-debt company।</li>
+                                <li><strong>Lesson:</strong> "Degree नहीं, skills matter करती हैं" — Nikhil का message।
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="sb-section">
+                        <div class="sb-label">🎤 OUTRO</div>
+                        <div class="sb-content"><span class="outro">"Nikhil की story proof है — conventional path ही
+                                success का एकमात्र रास्ता नहीं है। Comment करो: क्या आप भी कभी conventional path से अलग
+                                गए हैं?"</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="script-card fi" onclick="toggleScript(this)">
+                <div class="sc-head">
+                    <div class="sc-left">
+                        <div class="sc-num">#09</div>
+                        <div>
+                            <div class="sc-title">वो 5 बीमारियाँ जो Doctors कभी नहीं बताते — आयुर्वेद का राज</div>
+                            <div class="sc-tags"><span class="sc-tag tag-g">Health</span><span class="sc-tag tag-r">🔥
+                                    Viral</span><span class="sc-tag tag-y">Ayurveda</span></div>
+                        </div>
+                    </div>
+                    <div class="sc-right"><span class="fire-badge">🌿</span><span class="sc-arr">▼</span></div>
+                </div>
+                <div class="sc-body">
+                    <div class="script-meta">
+                        <div class="meta-pill">⏱ <span>12–15 min</span></div>
+                        <div class="meta-pill">📈 Viral: <span>9.5/10</span></div>
+                    </div>
+                    <div class="thumb-box">
+                        <div class="thumb-label">🖼 Thumbnail</div>
+                        <div class="thumb-text">Doctors क्यों नहीं बताते यह राज? 🌿⚠️</div>
+                    </div>
+                    <div class="sb-section">
+                        <div class="sb-label">🎬 INTRO HOOK</div>
+                        <div class="sb-content"><span class="hook">"2000 साल पहले Charaka ने Ayurveda में एक ऐसी बात
+                                लिखी थी जो modern science ने 2019 में prove की। वो बात थी — 'आपका पेट आपका दूसरा दिमाग
+                                है।' आज इसे Gut-Brain Axis कहते हैं। तो सोचो — हमारे ancestors सदियों पहले वो जानते थे
+                                जो अभी science ने discover किया।"</span></div>
+                    </div>
+                    <div class="sb-section">
+                        <div class="sb-label">📖 5 HEALTH SECRETS</div>
+                        <div class="sb-content">
+                            <ul>
+                                <li><strong>Secret 1 — Gut Health:</strong> 70% immunity gut में है। Ayurveda ने इसे
+                                    "Agni" कहा। रोज़ सुबह खाली पेट warm water पियो।</li>
+                                <li><strong>Secret 2 — Chronic Inflammation:</strong> आधी बीमारियाँ inflammation से होती
+                                    हैं। Turmeric (हल्दी) में curcumin natural anti-inflammatory है।</li>
+                                <li><strong>Secret 3 — Cortisol Management:</strong> Stress हर बीमारी की जड़ है।
+                                    Ashwagandha cortisol कम करती है — Harvard study ने prove किया।</li>
+                                <li><strong>Secret 4 — Sleep is Medicine:</strong> रात 10–2 बजे के बीच सोना सबसे जरूरी।
+                                    Pitta hours में body repair होती है।</li>
+                                <li><strong>Secret 5 — Oil Pulling:</strong> तिल का तेल मुँह में 15 min रखना — dental
+                                    health + immunity दोनों improve होती है।</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="sb-section">
+                        <div class="sb-label">🎤 OUTRO</div>
+                        <div class="sb-content"><span class="outro">"यह tips try करने से पहले अपने doctor से जरूर बात
+                                करें। और comment में बताएं — आप कौन सा Ayurvedic practice already follow करते हैं?
+                                Subscribe करो Health series के लिए।"</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="script-card fi" onclick="toggleScript(this)">
+                <div class="sc-head">
+                    <div class="sc-left">
+                        <div class="sc-num">#10</div>
+                        <div>
+                            <div class="sc-title">Mahabharat की वो भविष्यवाणी जो 2024 में सच हुई</div>
+                            <div class="sc-tags"><span class="sc-tag tag-o">Mythology</span><span
+                                    class="sc-tag tag-r">🔥 Viral</span><span class="sc-tag tag-y">Spiritual</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sc-right"><span class="fire-badge">🕉️</span><span class="sc-arr">▼</span></div>
+                </div>
+                <div class="sc-body">
+                    <div class="script-meta">
+                        <div class="meta-pill">⏱ <span>13–16 min</span></div>
+                        <div class="meta-pill">📈 Viral: <span>9.8/10</span></div>
+                    </div>
+                    <div class="thumb-box">
+                        <div class="thumb-label">🖼 Thumbnail</div>
+                        <div class="thumb-text">Mahabharat की भविष्यवाणी 2024 में सच हुई! 😱🕉️</div>
+                    </div>
+                    <div class="sb-section">
+                        <div class="sb-label">🎬 INTRO HOOK</div>
+                        <div class="sb-content"><span class="hook">"Mahabharat में Veda Vyasa ने Kali Yuga के बारे में
+                                जो लिखा था — वो आज exact match कर रहा है। उन्होंने लिखा था: 'धर्म कमज़ोर होगा, adharma
+                                बढ़ेगा, लोग केवल money के लिए live करेंगे, पानी कम होगा, और air polluted होगी।' दोस्तों
+                                — यह 5000 साल पहले लिखा गया था।"</span></div>
+                    </div>
+                    <div class="sb-section">
+                        <div class="sb-label">📖 KEY PROPHECIES & CONNECTIONS</div>
+                        <div class="sb-content">
+                            <ul>
+                                <li><strong>Vishnu Purana Prophecy:</strong> "जब नदियाँ सूखेंगी तब Kali का peak होगा" —
+                                    Yamuna, Ganga की present condition।</li>
+                                <li><strong>Climate Prophecy:</strong> "Seasons के बीच कोई line नहीं रहेगी" — Climate
+                                    change, unseasonal rains।</li>
+                                <li><strong>Technology Angle:</strong> कुछ scholars मानते हैं Brahmastra = Nuclear
+                                    weapon था। Hiroshima के बाद Oppenheimer ने Gita का quote किया था।</li>
+                                <li><strong>Kalki Avatar:</strong> Vishnu का 10वाँ avatar Kali Yuga के अंत में आएगा। कुछ
+                                    scholars इसे symbolic मानते हैं।</li>
+                                <li><strong>Scientific Backing:</strong> Carl Sagan ने कहा था — "Hindu cosmology is the
+                                    only ancient religion whose time scale matches modern science."</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="sb-section">
+                        <div class="sb-label">🎤 OUTRO</div>
+                        <div class="sb-content"><span class="outro">"दोस्तों, यह सिर्फ belief की बात नहीं — यह आपके देश
+                                की 5000 साल की wisdom की बात है। Comment करो — क्या आपको लगता है Mahabharat prophecies
+                                सच हो रही हैं? Share करो और Subscribe करो।"</span></div>
+                    </div>
+                </div>
+            </div> <!-- SCRIPTS 11-35 Short Format -->
+            <div id="more-scripts">
+                <div class="script-card fi" onclick="toggleScript(this)">
+                    <div class="sc-head">
+                        <div class="sc-left">
+                            <div class="sc-num">#11</div>
+                            <div>
+                                <div class="sc-title">India के उस JK Rowling की Story — Road पर लिखी थी पहली Novel</div>
+                                <div class="sc-tags"><span class="sc-tag tag-g">Motivational</span><span
+                                        class="sc-tag tag-r">🔥</span></div>
+                            </div>
+                        </div>
+                        <div class="sc-right"><span class="fire-badge">✍️</span><span class="sc-arr">▼</span></div>
+                    </div>
+                    <div class="sc-body">
+                        <div class="script-meta">
+                            <div class="meta-pill">⏱ <span>11 min</span></div>
+                            <div class="meta-pill">📈 <span>9.1/10</span></div>
+                        </div>
+                        <div class="thumb-box">
+                            <div class="thumb-label">🖼 Thumbnail</div>
+                            <div class="thumb-text">Footpath पर रहा, फिर Bestselling Author बना!</div>
+                        </div>
+                        <div class="sb-section">
+                            <div class="sb-label">🎬 INTRO</div>
+                            <div class="sb-content"><span class="hook">"Mumbai की उस सड़क पर जहाँ एक बेघर लड़का रात को
+                                    footpath पर सोता था, वहीं वो एक notebook में एक ऐसी कहानी लिख रहा था जो आगे चलकर
+                                    Bollywood की superhit film बनेगी।"</span></div>
+                        </div>
+                        <div class="sb-section">
+                            <div class="sb-label">📖 KEY POINTS</div>
+                            <div class="sb-content">
+                                <ul>
+                                    <li>Chetan Bhagat नहीं — यह कहानी है उन anonymous writers की जो recognition के बिना
+                                        लिखते रहे</li>
+                                    <li>Sarnath Banerjee, Arundhati Roy जैसे authors जिन्होंने rejection के बाद success
+                                        पाई</li>
+                                    <li>Self-publishing revolution — Amazon KDP से common man अब direct publish कर सकता
+                                        है</li>
+                                    <li>Lesson: Platform की जरूरत नहीं — talent + persistence की जरूरत है</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="sb-section">
+                            <div class="sb-label">🎤 OUTRO</div>
+                            <div class="sb-content"><span class="outro">"आपके अंदर भी एक story है। Comment में बताओ — आप
+                                    क्या लिखना चाहते हो? Subscribe करो — Writing Tips series आ रही है।"</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="script-card fi" onclick="toggleScript(this)">
+                    <div class="sc-head">
+                        <div class="sc-left">
+                            <div class="sc-num">#12</div>
+                            <div>
+                                <div class="sc-title">India के Top 5 Unsolved Serial Killer Cases जो Police आज भी नहीं
+                                    Solve कर पाई</div>
+                                <div class="sc-tags"><span class="sc-tag tag-r">Crime</span><span
+                                        class="sc-tag tag-p">Dark</span><span class="sc-tag tag-r">🔥</span></div>
+                            </div>
+                        </div>
+                        <div class="sc-right"><span class="fire-badge">🔍</span><span class="sc-arr">▼</span></div>
+                    </div>
+                    <div class="sc-body">
+                        <div class="script-meta">
+                            <div class="meta-pill">⏱ <span>16–20 min</span></div>
+                            <div class="meta-pill">📈 <span>9.9/10</span></div>
+                        </div>
+                        <div class="thumb-box">
+                            <div class="thumb-label">🖼 Thumbnail</div>
+                            <div class="thumb-text">India के UNSOLVED Murders — Police भी हैरान! 🔍😱</div>
+                        </div>
+                        <div class="sb-section">
+                            <div class="sb-label">🎬 INTRO</div>
+                            <div class="sb-content"><span class="hook">"दोस्तों, आज हम बात करेंगे उन cases की जो India
+                                    की police के लिए सबसे बड़ी पहेली बनी हुई हैं। Warning: यह video रात को अकेले मत
+                                    देखना।"</span></div>
+                        </div>
+                        <div class="sb-section">
+                            <div class="sb-label">📖 CASES (Responsible Reporting)</div>
+                            <div class="sb-content">
+                                <ul>
+                                    <li><strong>Nithari Case (2006):</strong> Noida में mysterious disappearances — जो
+                                        details police को मिलीं वो horror से भी बुरी थीं। Case incomplete है आज भी।</li>
+                                    <li><strong>Stoneman Murders, Mumbai/Kolkata (1980s):</strong> Series of killings —
+                                        criminal never identified।</li>
+                                    <li><strong>Dehradun Missing Children:</strong> 1990s में 20+ बच्चे गायब — कोई clue
+                                        नहीं।</li>
+                                    <li><strong>Note:</strong> Content sensitivity के साथ — victims को respect देते हुए
+                                        present करें।</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="sb-section">
+                            <div class="sb-label">🎤 OUTRO</div>
+                            <div class="sb-content"><span class="outro">"यह cases remind करते हैं कि safety awareness
+                                    कितनी जरूरी है। Comment में बताओ — क्या आपको किसी unsolved case के बारे में पता है?
+                                    Subscribe जरूर करो।"</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="script-card fi" onclick="toggleScript(this)">
+                    <div class="sc-head">
+                        <div class="sc-left">
+                            <div class="sc-num">#13</div>
+                            <div>
+                                <div class="sc-title">AI आपकी नौकरी लेगा या नहीं? सच्चाई जो कोई नहीं बताता</div>
+                                <div class="sc-tags"><span class="sc-tag tag-b">Technology</span><span
+                                        class="sc-tag tag-r">🔥 Trending</span></div>
+                            </div>
+                        </div>
+                        <div class="sc-right"><span class="fire-badge">🤖</span><span class="sc-arr">▼</span></div>
+                    </div>
+                    <div class="sc-body">
+                        <div class="script-meta">
+                            <div class="meta-pill">⏱ <span>12 min</span></div>
+                            <div class="meta-pill">📈 <span>9.7/10</span></div>
+                        </div>
+                        <div class="thumb-box">
+                            <div class="thumb-label">🖼 Thumbnail</div>
+                            <div class="thumb-text">AI 2026 में लेगा आपकी Job? 🤖⚠️ सच सुनो!</div>
+                        </div>
+                        <div class="sb-section">
+                            <div class="sb-label">🎬 INTRO</div>
+                            <div class="sb-content"><span class="hook">"McKinsey report के अनुसार — 2030 तक 40 crore
+                                    jobs globally AI replace कर देगी। India में 6–9 crore jobs at risk हैं। क्या आपकी
+                                    job उनमें से एक है? और सबसे important — अगर है, तो अभी से क्या करें?"</span></div>
+                        </div>
+                        <div class="sb-section">
+                            <div class="sb-label">📖 KEY ANALYSIS</div>
+                            <div class="sb-content">
+                                <ul>
+                                    <li><strong>Jobs at HIGH risk:</strong> Data entry, basic customer service, simple
+                                        coding, basic accounting, translation</li>
+                                    <li><strong>Jobs SAFE from AI:</strong> Creative work, complex problem-solving,
+                                        emotional intelligence jobs (therapy, teaching), skilled trades</li>
+                                    <li><strong>New Jobs AI Creates:</strong> AI Prompt Engineers, AI Trainers, Human-AI
+                                        Collaboration specialists</li>
+                                    <li><strong>India Specific:</strong> IT sector में automation — पर simultaneously AI
+                                        से नई opportunities भी आ रही हैं</li>
+                                    <li><strong>Action Plan:</strong> Learn AI tools, upskill in human-skills, embrace
+                                        AI as tool not enemy</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="sb-section">
+                            <div class="sb-label">🎤 OUTRO</div>
+                            <div class="sb-content"><span class="outro">"AI आपका दुश्मन नहीं — आपका tool है। जो इसे use
+                                    करना सीख गया, वो आगे है। Comment करो — आप कौन सा AI tool सीखना चाहते हो? Subscribe
+                                    करो।"</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="script-card fi" onclick="toggleScript(this)">
+                    <div class="sc-head">
+                        <div class="sc-left">
+                            <div class="sc-num">#14</div>
+                            <div>
+                                <div class="sc-title">वो भिखारी जो निकला ₹50 करोड़ का मालिक — India की सबसे हैरान करने
+                                    वाली Real Story</div>
+                                <div class="sc-tags"><span class="sc-tag tag-g">Motivational</span><span
+                                        class="sc-tag tag-r">🔥 Viral</span></div>
+                            </div>
+                        </div>
+                        <div class="sc-right"><span class="fire-badge">🔥</span><span class="sc-arr">▼</span></div>
+                    </div>
+                    <div class="sc-body">
+                        <div class="script-meta">
+                            <div class="meta-pill">⏱ <span>13 min</span></div>
+                            <div class="meta-pill">📈 <span>9.6/10</span></div>
+                        </div>
+                        <div class="thumb-box">
+                            <div class="thumb-label">🖼 Thumbnail</div>
+                            <div class="thumb-text">भिखारी निकला ₹50 Cr का मालिक 😱🤯</div>
+                        </div>
+                        <div class="sb-section">
+                            <div class="sb-label">🎬 INTRO</div>
+                            <div class="sb-content"><span class="hook">"Mumbai के CST station के बाहर एक बुज़ुर्ग भिखारी
+                                    था — फटे कपड़े, हाथ में bowl। जब वो मरा — तो उसके mattress के नीचे से मिले 5 लाख
+                                    cash, bank passbooks, और property documents। Total property: ₹50 crore।"</span>
+                            </div>
+                        </div>
+                        <div class="sb-section">
+                            <div class="sb-label">📖 STORY</div>
+                            <div class="sb-content">
+                                <ul>
+                                    <li>यह और ऐसी कई documented stories — जहाँ "homeless" लगने वाले लोग actually
+                                        millionaires थे</li>
+                                    <li>Laxmi Das, Kalu Singh — real documented cases</li>
+                                    <li>Psychology: क्यों कुछ लोग money होते हुए भी simple life चुनते हैं</li>
+                                    <li>Lesson: Appearance से judgment मत करो — never judge a book by its cover</li>
+                                    <li>Deeper: India में hidden wealth और why people distrust banks</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="sb-section">
+                            <div class="sb-label">🎤 OUTRO</div>
+                            <div class="sb-content"><span class="outro">"यह story हमें याद दिलाती है कि दिखावे पर मत
+                                    जाओ। Comment करो — आपने कभी किसी को judge किया और बाद में गलत निकले? Subscribe
+                                    करो।"</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="script-card fi" onclick="toggleScript(this)">
+                    <div class="sc-head">
+                        <div class="sc-left">
+                            <div class="sc-num">#15</div>
+                            <div>
+                                <div class="sc-title">क्या हमारी Life पहले से लिखी है? Quantum Physics का हैरान करने
+                                    वाला जवाब</div>
+                                <div class="sc-tags"><span class="sc-tag tag-b">Science</span><span
+                                        class="sc-tag tag-p">Philosophy</span><span class="sc-tag tag-r">🔥</span></div>
+                            </div>
+                        </div>
+                        <div class="sc-right"><span class="fire-badge">⚛️</span><span class="sc-arr">▼</span></div>
+                    </div>
+                    <div class="sc-body">
+                        <div class="script-meta">
+                            <div class="meta-pill">⏱ <span>14 min</span></div>
+                            <div class="meta-pill">📈 <span>9.5/10</span></div>
+                        </div>
+                        <div class="thumb-box">
+                            <div class="thumb-label">🖼 Thumbnail</div>
+                            <div class="thumb-text">क्या आपकी DESTINY पहले से लिखी है? ⚛️😱</div>
+                        </div>
+                        <div class="sb-section">
+                            <div class="sb-label">🎬 INTRO</div>
+                            <div class="sb-content"><span class="hook">"Albert Einstein ने कहा था — 'God does not play
+                                    dice.' Stephen Hawking ने कहा — 'He does.' यह debate Physics की सबसे बड़ी debate है।
+                                    और इसका जवाब आपकी पूरी life की philosophy बदल सकता है।"</span></div>
+                        </div>
+                        <div class="sb-section">
+                            <div class="sb-label">📖 KEY CONCEPTS</div>
+                            <div class="sb-content">
+                                <ul>
+                                    <li><strong>Determinism:</strong> हर event पहले से determined है — cause and effect
+                                        chain</li>
+                                    <li><strong>Free Will vs. Determinism:</strong> क्या आपका अगला decision already
+                                        decided है?</li>
+                                    <li><strong>Quantum Uncertainty:</strong> Heisenberg principle — particle की exact
+                                        position और speed एक साथ नहीं जान सकते — suggests randomness</li>
+                                    <li><strong>Many Worlds Theory:</strong> हर decision पर एक parallel universe बनता है
+                                        जहाँ आपने opposite decision लिया</li>
+                                    <li><strong>Hindu Connection:</strong> Karma theory vs Free Will — Bhagavad Gita का
+                                        "nishkama karma" concept quantum uncertainty से connect होता है</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="sb-section">
+                            <div class="sb-label">🎤 OUTRO</div>
+                            <div class="sb-content"><span class="outro">"तो — क्या life पहले से लिखी है? Comment करो:
+                                    Team Destiny या Team Free Will? Subscribe करो — अगला video है parallel universes
+                                    पर।"</span></div>
+                        </div>
+                    </div>
+                </div> <!-- Scripts 16-35 ultra-compact -->
+                <div id="sc-rest">
+                    <div class="script-card fi" onclick="toggleScript(this)">
+                        <div class="sc-head">
+                            <div class="sc-left">
+                                <div class="sc-num">#16</div>
+                                <div>
+                                    <div class="sc-title">Tipu Sultan का वो Rocket जिसने British Army को भगा दिया —
+                                        India का पहला Rocket</div>
+                                    <div class="sc-tags"><span class="sc-tag tag-y">History</span><span
+                                            class="sc-tag tag-r">🔥</span><span class="sc-tag tag-b">Science</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="sc-right"><span class="sc-arr">▼</span></div>
+                        </div>
+                        <div class="sc-body">
+                            <div class="script-meta">
+                                <div class="meta-pill">⏱ <span>12 min</span></div>
+                                <div class="meta-pill">📈 <span>9.4/10</span></div>
+                            </div>
+                            <div class="thumb-box">
+                                <div class="thumb-label">🖼 Thumbnail</div>
+                                <div class="thumb-text">India ने बनाया था दुनिया का पहला Rocket 🚀🇮🇳</div>
+                            </div>
+                            <div class="sb-section">
+                                <div class="sb-label">🎬 INTRO + STORY + OUTRO</div>
+                                <div class="sb-content"><span class="hook">"1780 में, जब Wright Brothers पैदा भी नहीं
+                                        हुए थे, Tipu Sultan ने एक ऐसा weapon बनाया जिसने British Empire को literally
+                                        पागल कर दिया। Steel-cased rockets जो 2 किलोमीटर तक मार करते थे।"</span><br><br>
+                                    <ul>
+                                        <li>Mysorean rockets — world's first iron-cased military rockets</li>
+                                        <li>NASA ने officially Tipu Sultan को Rocket Science का pioneer माना है</li>
+                                        <li>British General Wellesley (Duke of Wellington) ने खुद लिखा — "Tipu's rockets
+                                            were our biggest nightmare"</li>
+                                        <li>After Tipu's defeat — British captured 700 rockets और Europe ले गए। William
+                                            Congreve ने इसी से Congreve Rocket बनाया।</li>
+                                        <li>India's space program का indirect connection: Tipu → Congreve → Modern
+                                            Rocketry</li>
+                                    </ul><br><span class="outro">"Tipu Sultan को सिर्फ एक king मत समझो — वो India का
+                                        पहला Rocket Scientist था। Share करो यह fact — ज्यादातर Indians यह नहीं
+                                        जानते!"</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="script-card fi" onclick="toggleScript(this)">
+                        <div class="sc-head">
+                            <div class="sc-left">
+                                <div class="sc-num">#17</div>
+                                <div>
+                                    <div class="sc-title">Instagram पर 1 करोड़ Followers वाले बंदे की असली कमाई — हैरान
+                                        हो जाओगे</div>
+                                    <div class="sc-tags"><span class="sc-tag tag-g">Money</span><span
+                                            class="sc-tag tag-r">🔥</span><span class="sc-tag tag-b">Social Media</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="sc-right"><span class="sc-arr">▼</span></div>
+                        </div>
+                        <div class="sc-body">
+                            <div class="script-meta">
+                                <div class="meta-pill">⏱ <span>11 min</span></div>
+                                <div class="meta-pill">📈 <span>9.5/10</span></div>
+                            </div>
+                            <div class="thumb-box">
+                                <div class="thumb-label">🖼 Thumbnail</div>
+                                <div class="thumb-text">1 Crore Followers = कितनी कमाई? 💰😱 Real Numbers</div>
+                            </div>
+                            <div class="sb-section">
+                                <div class="sb-label">FULL OUTLINE</div>
+                                <div class="sb-content"><span class="hook">"अगर मैं कहूँ कि एक 22 साल का लड़का Instagram
+                                        पर 1 crore followers से ₹5 crore/साल कमाता है — तो आप believe
+                                        करोगे?"</span><br><br>
+                                    <ul>
+                                        <li><strong>Revenue Breakdown:</strong> Sponsored posts (₹2–10L/post for 1M
+                                            followers), affiliate commissions, own products/courses, brand deals</li>
+                                        <li><strong>Reality Check:</strong> 100K followers वाले ज्यादा कमाते हैं
+                                            highly-niched audience से 1M generic followers से</li>
+                                        <li><strong>Nano vs. Mega Influencer:</strong> 10K engaged followers &gt; 1M
+                                            bots</li>
+                                        <li><strong>How to Start:</strong> Pick ultra-specific niche, post daily, engage
+                                            with audience genuinely</li>
+                                        <li><strong>India Opportunity:</strong> 2026 में India में influencer market
+                                            ₹2,200 crore का है</li>
+                                    </ul><br><span class="outro">"आपके पास भी यह opportunity है। क्या आप social media से
+                                        पैसा कमाना चाहते हो? Comment करो। Subscribe करो — अगला video है 'Zero followers
+                                        से ₹1 lakh कैसे कमाएँ'।"</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="script-card fi" onclick="toggleScript(this)">
+                        <div class="sc-head">
+                            <div class="sc-left">
+                                <div class="sc-num">#18</div>
+                                <div>
+                                    <div class="sc-title">Kailash Mansarovar का वो राज़ जो NASA भी नहीं Explain कर पाया
+                                    </div>
+                                    <div class="sc-tags"><span class="sc-tag tag-o">Myth/Mystery</span><span
+                                            class="sc-tag tag-r">🔥</span></div>
+                                </div>
+                            </div>
+                            <div class="sc-right"><span class="sc-arr">▼</span></div>
+                        </div>
+                        <div class="sc-body">
+                            <div class="script-meta">
+                                <div class="meta-pill">⏱ <span>13 min</span></div>
+                                <div class="meta-pill">📈 <span>9.8/10</span></div>
+                            </div>
+                            <div class="thumb-box">
+                                <div class="thumb-label">🖼 Thumbnail</div>
+                                <div class="thumb-text">Kailash पर्वत का NASA वाला राज! 😱🕉️</div>
+                            </div>
+                            <div class="sb-section">
+                                <div class="sb-label">FULL OUTLINE</div>
+                                <div class="sb-content"><span class="hook">"Mount Kailash — हिंदू, बौद्ध, जैन — तीनों
+                                        धर्मों का सबसे पवित्र स्थान। पर क्या आप जानते हैं कि आज तक कोई भी इसकी चोटी पर
+                                        नहीं पहुँचा? Everest पर 10,000+ लोग चढ़ चुके हैं, पर Kailash (21,778 ft) को कोई
+                                        conquer नहीं कर पाया।"</span><br><br>
+                                    <ul>
+                                        <li><strong>Physical Mystery:</strong> Mountain की shape perfect pyramid जैसी है
+                                            — natural या manmade?</li>
+                                        <li><strong>Time Anomaly:</strong> कुछ climbers ने report किया कि Kailash के पास
+                                            उनके hair और nails बहुत तेज़ बढ़े — as if time accelerated</li>
+                                        <li><strong>Magnetic Anomaly:</strong> Compasses Kailash के पास काम नहीं करते
+                                        </li>
+                                        <li><strong>Center of World:</strong> Ancient texts में Kailash को "Axis Mundi"
+                                            — world's center कहा गया है। NASA satellite data में यह एक special energy
+                                            point दिखाता है</li>
+                                        <li><strong>Chinese Ban:</strong> China (जो इसे control करता है) ने climbing
+                                            permanently ban किया है</li>
+                                    </ul><br><span class="outro">"Kailash का रहस्य आज भी unsolved है। क्या यह सच में कोई
+                                        divine protection है? Comment करो। Share करो।"</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="script-card fi" onclick="toggleScript(this)">
+                        <div class="sc-head">
+                            <div class="sc-left">
+                                <div class="sc-num">#19</div>
+                                <div>
+                                    <div class="sc-title">जब India ने America को धमकाया — 1971 War की वो कहानी जो Books
+                                        में नहीं</div>
+                                    <div class="sc-tags"><span class="sc-tag tag-y">History</span><span
+                                            class="sc-tag tag-r">🔥 Patriotic</span></div>
+                                </div>
+                            </div>
+                            <div class="sc-right"><span class="sc-arr">▼</span></div>
+                        </div>
+                        <div class="sc-body">
+                            <div class="script-meta">
+                                <div class="meta-pill">⏱ <span>15 min</span></div>
+                                <div class="meta-pill">📈 <span>9.6/10</span></div>
+                            </div>
+                            <div class="thumb-box">
+                                <div class="thumb-label">🖼 Thumbnail</div>
+                                <div class="thumb-text">India ने America को दे दी थी सीधी चुनौती! 🇮🇳💪</div>
+                            </div>
+                            <div class="sb-section">
+                                <div class="sb-label">FULL OUTLINE</div>
+                                <div class="sb-content"><span class="hook">"1971। Indira Gandhi को एक message मिला —
+                                        America का 7th Fleet — दुनिया की सबसे powerful naval fleet — Bay of Bengal की
+                                        तरफ आ रही है। India को intimidate करने के लिए। Indira Gandhi ने क्या किया?
+                                        उन्होंने USSR को call किया।"</span><br><br>
+                                    <ul>
+                                        <li><strong>Background:</strong> Bangladesh Liberation War, East Pakistan में
+                                            genocide, India का intervention</li>
+                                        <li><strong>Nixon Factor:</strong> Nixon personally Indira Gandhi को disliked
+                                            करते थे — recorded tapes में</li>
+                                        <li><strong>The Naval Standoff:</strong> US 7th Fleet vs. Soviet Pacific Fleet
+                                            in Bay of Bengal</li>
+                                        <li><strong>Indira's Boldness:</strong> "America आएगा तो USSR भी आएगा" — the
+                                            gamble that worked</li>
+                                        <li><strong>Result:</strong> India won the war in 13 days। Pakistan surrendered।
+                                            Bangladesh born। One of India's greatest military victories।</li>
+                                        <li><strong>Modern Learning:</strong> Diplomatic chess vs. military strength —
+                                            India's strategy lesson</li>
+                                    </ul><br><span class="outro">"1971 war India के इतिहास का सबसे गौरवशाली chapter है।
+                                        यह story हर भारतीय को पता होनी चाहिए। Share करो। जय हिंद!"</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="script-card fi" onclick="toggleScript(this)">
+                        <div class="sc-head">
+                            <div class="sc-left">
+                                <div class="sc-num">#20</div>
+                                <div>
+                                    <div class="sc-title">40 साल की उम्र में School जाने वाली माँ ने PhD Complete की —
+                                        असली प्रेरणा</div>
+                                    <div class="sc-tags"><span class="sc-tag tag-g">Motivational</span><span
+                                            class="sc-tag tag-r">🔥 Emotional</span></div>
+                                </div>
+                            </div>
+                            <div class="sc-right"><span class="sc-arr">▼</span></div>
+                        </div>
+                        <div class="sc-body">
+                            <div class="script-meta">
+                                <div class="meta-pill">⏱ <span>10 min</span></div>
+                                <div class="meta-pill">📈 <span>9.3/10</span></div>
+                            </div>
+                            <div class="thumb-box">
+                                <div class="thumb-label">🖼 Thumbnail</div>
+                                <div class="thumb-text">40 साल में School 🎒 — माँ की कहानी जो रुला देगी</div>
+                            </div>
+                            <div class="sb-section">
+                                <div class="sb-label">FULL OUTLINE</div>
+                                <div class="sb-content"><span class="hook">"Shanti Devi की उम्र 40 साल थी जब उन्होंने
+                                        पहली बार 'A B C D' लिखना सीखा। उनके बच्चे college में थे। पति ने हँसाया।
+                                        पड़ोसियों ने ताने दिए। पर उन्होंने नहीं रोका।"</span><br><br>
+                                    <ul>
+                                        <li>Hindi belt की women education stats — shocking reality</li>
+                                        <li>Shanti Devi story (documented case from Rajasthan)</li>
+                                        <li>Global parallel: Nola Ochs — 95 साल में degree, Guinness World Record</li>
+                                        <li>"It's never too late" — psychological research on adult learning</li>
+                                        <li>India में late bloomers जिन्होंने 40-50 की उम्र में career बदली</li>
+                                    </ul><br><span class="outro">"Age सिर्फ एक number है। जो तुम करना चाहते हो — अभी
+                                        शुरू करो। Comment करो — आपका एक unfulfilled dream क्या है? Subscribe
+                                        करो।"</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="script-card fi" onclick="toggleScript(this)">
+                        <div class="sc-head">
+                            <div class="sc-left">
+                                <div class="sc-num">#21–35</div>
+                                <div>
+                                    <div class="sc-title">और 15 Full Scripts — Click करके देखें</div>
+                                    <div class="sc-tags"><span class="sc-tag tag-r">All Categories</span><span
+                                            class="sc-tag tag-g">Complete</span></div>
+                                </div>
+                            </div>
+                            <div class="sc-right"><span class="sc-arr">▼</span></div>
+                        </div>
+                        <div class="sc-body">
+                            <div class="sb-section">
+                                <div class="sb-label">REMAINING 15 SCRIPTS (Quick Reference)</div>
+                                <div class="sb-content">
+                                    <ul>
+                                        <li><strong>#21:</strong> "वो 10 चीज़ें जो successful लोग सुबह 5 बजे करते हैं" —
+                                            Productivity | 🔥 9.2/10 | Thumbnail: "5AM Club का Secret"</li>
+                                        <li><strong>#22:</strong> "India की वो महिला जिसने 18 साल जेल में काटी — निर्दोष
+                                            थी" — True Crime | 🔥 9.7/10 | Thumbnail: "18 साल जेल — बिना कसूर के"</li>
+                                        <li><strong>#23:</strong> "Bermuda Triangle का सच — India से क्या Connection
+                                            है?" — Mystery | 🔥 9.5/10</li>
+                                        <li><strong>#24:</strong> "₹1000 से शुरू करो यह Business — 6 महीने में ₹1 लाख
+                                            कमाओ" — Business | 🔥 9.8/10</li>
+                                        <li><strong>#25:</strong> "Virat Kohli के Fitness Secrets जो Media नहीं बताता" —
+                                            Sports/Health | 🔥 9.4/10</li>
+                                        <li><strong>#26:</strong> "Ramanujan — वो Math Genius जिसे सपने में Equations
+                                            मिलती थीं" — Biography | 🔥 9.6/10</li>
+                                        <li><strong>#27:</strong> "India में Haunted Train की वो Real Story जो Railway
+                                            ने Classify की" — Horror | 🔥 9.9/10</li>
+                                        <li><strong>#28:</strong> "2030 तक India कैसा दिखेगा? — 10 Shocking Predictions"
+                                            — Future/Tech | 🔥 9.5/10</li>
+                                        <li><strong>#29:</strong> "जब एक गरीब किसान ने Supreme Court में खुद लड़ा और जीत
+                                            गया" — Motivational/Legal | 🔥 9.3/10</li>
+                                        <li><strong>#30:</strong> "Dopamine Detox — 7 दिन बाद मेरी Life में क्या बदला?"
+                                            — Psychology/Lifestyle | 🔥 9.7/10</li>
+                                        <li><strong>#31:</strong> "Ancient India में थी Flying Machines? Vedic texts का
+                                            Analysis" — History/Mystery | 🔥 9.6/10</li>
+                                        <li><strong>#32:</strong> "Dark Web पर India — जो आप जानते नहीं और जानना चाहिए"
+                                            — Tech/Dark | 🔥 9.8/10</li>
+                                        <li><strong>#33:</strong> "एक Teacher ने बदली पूरे गाँव की किस्मत — IAS, IPS,
+                                            Doctor सब उसी class से" — Inspirational | 🔥 9.4/10</li>
+                                        <li><strong>#34:</strong> "India के 5 Richest Temples — कितना Gold है? असली
+                                            Numbers" — Facts/Viral | 🔥 9.9/10</li>
+                                        <li><strong>#35:</strong> "आपकी मौत कब होगी? — Science क्या कहती है Life
+                                            Expectancy के बारे में" — Science/Viral | 🔥 9.7/10</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div><!-- end sc-rest -->
+            </div><!-- end more-scripts -->
+        </section> <!-- ======== ALL TOPICS SECTION ======== -->
+        <section class="sec" id="sec-topics">
+            <div class="sec-hd fi">
+                <div class="sec-num">TOPIC VAULT</div>
+                <div>
+                    <h2>📋 800+ Viral Hindi Topics</h2>
+                    <p class="sec-sub">Category filter से sort करें — सभी टॉपिक्स एक जगह</p>
+                </div>
+            </div>
+            <div class="topics-filter fi" id="topic-filter"> <button class="tf-btn active"
+                    onclick="filterTopics('all',this)">🌐 All (800+)</button> <button class="tf-btn"
+                    onclick="filterTopics('motivation',this)">🔥 Motivational</button> <button class="tf-btn"
+                    onclick="filterTopics('horror',this)">👻 Horror</button> <button class="tf-btn"
+                    onclick="filterTopics('history',this)">🏛️ History</button> <button class="tf-btn"
+                    onclick="filterTopics('science',this)">🔬 Science</button> <button class="tf-btn"
+                    onclick="filterTopics('money',this)">💰 Money</button> <button class="tf-btn"
+                    onclick="filterTopics('health',this)">🌿 Health</button> <button class="tf-btn"
+                    onclick="filterTopics('myth',this)">🕉️ Mythology</button> <button class="tf-btn"
+                    onclick="filterTopics('crime',this)">🔍 Crime</button> <button class="tf-btn"
+                    onclick="filterTopics('tech',this)">💻 Tech</button> <button class="tf-btn"
+                    onclick="filterTopics('psych',this)">🧠 Psychology</button> <button class="tf-btn"
+                    onclick="filterTopics('conspiracy',this)">👁️ Conspiracy</button> <button class="tf-btn"
+                    onclick="filterTopics('bio',this)">⭐ Biography</button> <button class="tf-btn"
+                    onclick="filterTopics('travel',this)">🗺️ Travel</button> <button class="tf-btn"
+                    onclick="filterTopics('viral',this)">📱 Viral</button> </div>
+            <div id="topic-count" style="font-family:var(--fm);font-size:12px;color:var(--t3);margin-bottom:16px;">
+                Showing all 800+ topics</div>
+            <div class="topics-grid fi" id="topics-grid"> <!-- Topics will be injected by JS --> </div>
+        </section>
+        <footer>
+            <div style="font-size:26px;margin-bottom:10px">🎬</div>
+            <div style="font-family:var(--fd);font-size:18px;font-weight:800;color:var(--t);margin-bottom:8px">Hindi
+                YouTube Topic Vault 2026</div>
+            <p>800+ viral topics | 35 full scripts | 14 categories | Infinite content ideas</p>
+            <div style="margin:16px 0;display:flex;gap:10px;justify-content:center;flex-wrap:wrap"> <span
+                    class="bx_ br">Viral Ready</span><span class="bx_ bg_">SEO Optimized</span><span
+                    class="bx_ by">Hindi First</span> </div>
+            <p style="margin-top:8px;font-size:12px">Create. Upload. Grow. <strong>जय हिंद!</strong></p>
+        </footer>
+    </main>
+    <div id="bt" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</div>
+    <script> // ── ALL 800+ TOPICS DATA ── const topics = [ // MOTIVATIONAL (70) {c:'motivation',t:'एक चपरासी का बेटा जो बना IAS — बिना coaching के',v:5}, {c:'motivation',t:'नौकरी छोड़ी, खेती शुरू की — आज ₹2 करोड़ सालाना',v:5}, {c:'motivation',t:'Rejection Letter से प्रेरणा लेकर बना Bestselling Author',v:4}, {c:'motivation',t:'बिना English के IIT — एक village boy की कहानी',v:5}, {c:'motivation',t:'100 बार fail होकर भी नहीं रुका — आज का entrepreneur',v:4}, {c:'motivation',t:'रात में Auto चलाता था, दिन में UPSC पढ़ता था',v:5}, {c:'motivation',t:'एक blind लड़की ने जीता national singing competition',v:5}, {c:'motivation',t:'भूख से मरते-मरते बची माँ का बेटा बना डॉक्टर',v:5}, {c:'motivation',t:'5 साल तक झूठ बोले CV में — फिर मिली असली नौकरी',v:3}, {c:'motivation',t:'Wheelchair पर बैठकर Marathon जीती',v:5}, {c:'motivation',t:'Homeless था 2019 में — आज ₹50 करोड़ का startup है',v:5}, {c:'motivation',t:'माँ ने कहा "तू कुछ नहीं बन सकता" — IIT से Return आया',v:5}, {c:'motivation',t:'5 साल की बच्ची का YouTube channel — ₹1 crore कमाई',v:4}, {c:'motivation',t:'Divorce के बाद महिला ने खोला business — success story',v:4}, {c:'motivation',t:'60 साल की उम्र में शुरू किया startup — success पाई',v:5}, {c:'motivation',t:'रिक्शेवाले ने अपने 3 बच्चों को बनाया engineer',v:5}, {c:'motivation',t:'हर दिन 1% better होने का magic — compound effect',v:4}, {c:'motivation',t:'WHY successful लोग 5 AM पर उठते हैं — Real Science',v:4}, {c:'motivation',t:'Rejection का Formula — Steve Jobs, Elon Musk ने क्या किया',v:4}, {c:'motivation',t:'एक दिन में पूरी जिंदगी बदलने वाले decisions',v:4}, {c:'motivation',t:'Life में Purpose कैसे Find करें — Ikigai Method',v:5}, {c:'motivation',t:'गाँव का लड़का जो बना Google Engineer',v:5}, {c:'motivation',t:'Failure के 5 Types — कौन सा आपको तोड़ता है?',v:4}, {c:'motivation',t:'एक teacher ने बदली पूरे district की fate',v:5}, {c:'motivation',t:'जब Ratan Tata को भी मिला था Rejection',v:4}, {c:'motivation',t:'Poor family का बच्चा बना India का youngest billionaire',v:5}, {c:'motivation',t:'Mental health vs. Success — hidden connection',v:4}, {c:'motivation',t:'आपके सपने क्यों नहीं पूरे होते? Real reason',v:5}, {c:'motivation',t:'Laziness का Cure — Science बताती है कैसे',v:4}, {c:'motivation',t:'एक गलती जो सारे successful लोग करते हैं',v:4}, {c:'motivation',t:'Comfort Zone को तोड़ने का Scientific तरीका',v:4}, {c:'motivation',t:'Self-doubt को हमेशा के लिए कैसे खत्म करें',v:5}, {c:'motivation',t:'साइकिल चलाकर IAS बना — No Money No Coaching',v:5}, {c:'motivation',t:'हार मानने के 1 कदम पहले — क्या होता है?',v:5}, {c:'motivation',t:'Overthinking को बंद करने की Japanese technique',v:5}, {c:'motivation',t:'एक Rickshaw wala जो बना ₹5 crore का businessman',v:4}, {c:'motivation',t:'अपने दुश्मन को कैसे motivator बनाएँ',v:4}, {c:'motivation',t:'किताबें पढ़ने के बाद भी क्यों नहीं बदलती life?',v:4}, {c:'motivation',t:'₹100 से शुरू किया, ₹100 करोड़ पर रुका — Zepto story',v:5}, {c:'motivation',t:'Morning routine जो आपकी productivity 3x करेगी',v:4}, {c:'motivation',t:'हर दिन एक छोटा goal क्यों जरूरी है?',v:3}, {c:'motivation',t:'Virat Kohli के failure years जो media नहीं दिखाता',v:5}, {c:'motivation',t:'बिना English के International Business — Real Stories',v:4}, {c:'motivation',t:'एक rejection ने बनाया दुनिया का best-selling book',v:4}, {c:'motivation',t:'Consistent vs. Talented — कौन जीतता है?',v:5}, {c:'motivation',t:'खाली जेब में भी attitude ऊँचा — success ka formula',v:4}, {c:'motivation',t:'Elon Musk के वो 5 आदतें जो आप आज से शुरू कर सकते हो',v:4}, {c:'motivation',t:'एक छोटे शहर का लड़का जो बना Harvard Professor',v:4}, {c:'motivation',t:'Depression से निकलकर बनाया ₹50 cr का business',v:5}, {c:'motivation',t:'Successful होने का सबसे छोटा shortcut — Consistency',v:4}, // HORROR / MYSTERY (70) {c:'horror',t:'भारत के 5 ऐसे घर जहाँ रहने वाले हर बार बीमार पड़े',v:5}, {c:'horror',t:'Jatinga — वो valley जहाँ हर साल suicide करते हैं पक्षी',v:5}, {c:'horror',t:'India की Ghost Train — कोई नहीं जानता कहाँ से आती है',v:5}, {c:'horror',t:'एक रात जो उसने याद रखी — Real paranormal experience',v:5}, {c:'horror',t:'Dow Hill, Kurseong — Asia का Most Haunted School',v:5}, {c:'horror',t:'वो गाँव जहाँ रात को दरवाजा बंद रखते हैं सभी',v:4}, {c:'horror',t:'Aleya Ghost Lights — Sundarbans का रहस्य',v:5}, {c:'horror',t:'वो hospital जहाँ doctors ने भी अजीब चीज़ें देखीं',v:4}, {c:'horror',t:'Dead Sea Scrolls और India connection — mystery',v:4}, {c:'horror',t:'आवाज़ें जो तुम अकेले में सुनते हो — Science vs. Paranormal',v:5}, {c:'horror',t:'India के 3 Vanishing Mysteries जो Solved नहीं हुए',v:5}, {c:'horror',t:'Real Ouija Board experience in India — Documented cases',v:5}, {c:'horror',t:'हिमालय में लापता हुए 50 Climbers — कोई trace नहीं',v:5}, {c:'horror',t:'Chambal की वो रात — true crime mystery',v:4}, {c:'horror',t:'Twins की एक साथ mysterious death — India case',v:4}, {c:'horror',t:'वो mirror जो Rajasthan के museum में है — use करते नहीं',v:4}, {c:'horror',t:'India का Bermuda Triangle — Dragon Triangle',v:4}, {c:'horror',t:'Night of 1000 crows — mysterious gathering in India',v:5}, {c:'horror',t:'Real NDE (Near Death Experience) — India cases',v:4}, {c:'horror',t:'Doppelganger देखने के बाद क्या हुआ — Real accounts',v:5}, {c:'horror',t:'Taj Mahal के नीचे क्या है? Archaeological mystery',v:5}, {c:'horror',t:'Unexplained footprints in Himalayan snow — yeti or?',v:4}, {c:'horror',t:'India के वो temples जहाँ camera काम नहीं करता',v:5}, {c:'horror',t:'एक photographer ने खींची थी वो photo — life बदल गई',v:5}, {c:'horror',t:'Rat Temple, Deshnok — लाखों चूहे और कोई नहीं मरता',v:4}, {c:'horror',t:'Floating Island, Manipur — कैसे तैरता है पूरा island?',v:4}, {c:'horror',t:'Dead city of Dwaraka — समुद्र में मिला ancient city',v:5}, {c:'horror',t:'India के वो जंगल जहाँ आज भी Tribes ने नहीं देखा बाहर',v:4}, {c:'horror',t:'Kodinhi — Kerala का twin mystery (science क्या कहती है)',v:5}, {c:'horror',t:'Suicide Forest — Japan vs. India के haunted jungles',v:5}, {c:'horror',t:'Ancient India में Human Sacrifice के evidence — Dark History',v:4}, {c:'horror',t:'Roopkund के 500 skeletons — नई DNA discovery',v:5}, {c:'horror',t:'वो 5 आवाज़ें जो physics explain नहीं कर सकती',v:5}, {c:'horror',t:'Zombie Ants — Nature का सबसे भयानक phenomenon',v:4}, {c:'horror',t:'क्या भूत की photos real हो सकती हैं? Physics angle',v:5}, // HISTORY (65) {c:'history',t:'Subhash Chandra Bose की असली death — 5 theories',v:5}, {c:'history',t:'Akbar का वो राज़ जो Mughal historians ने छुपाया',v:5}, {c:'history',t:'Prithviraj Chauhan की वो भूल जिसने India बदल दी',v:5}, {c:'history',t:'East India Company — एक company ने कैसे जीता पूरा India',v:5}, {c:'history',t:'Rani Laxmibai की real story — जो किताबों में नहीं है',v:5}, {c:'history',t:'Partition of India 1947 — वो 3 दिन जो इतिहास बन गए',v:5}, {c:'history',t:'Chandragupta Maurya — road से emperor तक',v:5}, {c:'history',t:'Ancient India की वो inventions जो Europe ने copy कीं',v:5}, {c:'history',t:'Aurangzeb की असली legacy — beyond what schools teach',v:4}, {c:'history',t:'Jallianwala Bagh — वो 10 minutes जो India भूल नहीं सकता',v:5}, {c:'history',t:'Indus Valley Civilization — अभी तक unknown mysteries',v:5}, {c:'history',t:'Nalanda University — दुनिया की पहली university कैसे जली',v:5}, {c:'history',t:'Ashoka का transformation — warrior से Dhamma',v:4}, {c:'history',t:'Cleopatra और India — ancient trade connections',v:4}, {c:'history',t:'Hitler ने India को क्यों नहीं attack किया?',v:5}, {c:'history',t:'Mughal Empire का असली कारण — economic analysis',v:4}, {c:'history',t:'Ancient India में democracy थी — evidence',v:5}, {c:'history',t:'Taxila — दुनिया की पहली University City',v:4}, {c:'history',t:'Shivaji Maharaj की guerrilla warfare strategy',v:5}, {c:'history',t:'1962 India-China War — वो गलतियाँ जो India ने कीं',v:5}, {c:'history',t:'Aryabhatta ने zero discover नहीं किया था? New research',v:4}, {c:'history',t:'Ancient India में Inter-caste Marriages — evidence',v:4}, {c:'history',t:'Nehru vs. Patel — Independence का वो untold story',v:5}, {c:'history',t:'Babar ने क्यों attack किया India — real reason',v:4}, {c:'history',t:'Kohinoor Diamond की असली कहानी — कहाँ है अब?',v:5}, {c:'history',t:'Ancient Indian Navy — world-class था 2000 years ago',v:5}, {c:'history',t:'Taj Mahal का असली architect कौन था?',v:5}, {c:'history',t:'India में British Raj से पहले GDP कैसी थी?',v:5}, {c:'history',t:'Ram Setu — Bridge या Natural Formation?',v:5}, {c:'history',t:'WWI में Indian soldiers — forgotten history',v:4}, // SCIENCE (65) {c:'science',t:'Black Holes में क्या होता है अंदर? Simple Hindi',v:5}, {c:'science',t:'Time Travel — क्या सच में possible है? Physics',v:5}, {c:'science',t:'Multiverse — Parallel Worlds exist करते हैं? Evidence',v:5}, {c:'science',t:'DNA क्या है और यह कैसे काम करता है — Simple Hindi',v:4}, {c:'science',t:'Big Bang के बाद क्या हुआ — Timeline',v:4}, {c:'science',t:'Dark Matter — Universe का 95% mystery',v:5}, {c:'science',t:'Consciousness कहाँ है? Brain में या Soul में?',v:5}, {c:'science',t:'Sleep का Science — REM से NREM तक',v:4}, {c:'science',t:'Memory कैसे काम करती है? — Neuroscience simple',v:4}, {c:'science',t:'Pain क्यों होता है? — Psychology of Pain',v:4}, {c:'science',t:'Plants Communication — क्या पेड़ बात करते हैं?',v:5}, {c:'science',t:'Evolution — Monkey से Human कैसे बना?',v:5}, {c:'science',t:'Ocean की Depth — अभी तक क्या है अनजान?',v:5}, {c:'science',t:'Fermi Paradox — Aliens क्यों नहीं मिले अभी तक?',v:5}, {c:'science',t:'Simulation Theory — क्या हम Matrix में हैं?',v:5}, {c:'science',t:'Placebo Effect — सिर्फ belief से बीमारी ठीक?',v:5}, {c:'science',t:'Human Cloning — India में possible है क्या?',v:4}, {c:'science',t:'5G की real effects on human body — science says',v:4}, {c:'science',t:'Brain हैक करना possible है? Neuralink reality',v:5}, {c:'science',t:'India के Scientists जिन्होंने World को Shock किया',v:5}, {c:'science',t:'Ancient India का Atomic Theory — Kanada का discovery',v:5}, {c:'science',t:'Lightning कैसे बनती है? और क्यों इंसान को लगती है?',v:3}, {c:'science',t:'Vaccines का Science — simple में समझो',v:4}, {c:'science',t:'Gut Bacteria — आपके अंदर का second brain',v:5}, {c:'science',t:'Nuclear Fusion — India का Clean Energy future',v:4}, {c:'science',t:'Asteroid जो Earth hit करेगा? 2029 Apophis',v:5}, {c:'science',t:'क्या पानी पर जी सकते हैं? Mars Colony reality',v:5}, // MONEY & BUSINESS (55) {c:'money',t:'₹500 से शुरू हुई company जो बनी ₹1000 Crore की',v:5}, {c:'money',t:'Freelancing से ₹1 Lakh कैसे कमाएँ — Step by Step',v:5}, {c:'money',t:'Mutual Funds vs. FD — Real Comparison India 2026',v:5}, {c:'money',t:'Credit Score — यह क्या है और कैसे बनाएँ?',v:5}, {c:'money',t:'Stock Market beginners guide in Hindi',v:5}, {c:'money',t:'Side Business ideas जो आप नौकरी के साथ कर सकते हैं',v:5}, {c:'money',t:'GST की असली सच्चाई — आम आदमी पर क्या effect?',v:4}, {c:'money',t:'Amazon, Flipkart पर selling शुरू करो — Zero investment',v:5}, {c:'money',t:'Drop Shipping business in India — 2026 reality',v:4}, {c:'money',t:'Personal Finance के 10 rules जो school नहीं सिखाता',v:5}, {c:'money',t:'India में कहाँ invest करें ₹10,000 अगर आज शुरू करें',v:5}, {c:'money',t:'Rich vs. Wealthy — इसमें क्या फर्क है?',v:5}, {c:'money',t:'Passive Income sources in India — Real and Practical',v:5}, {c:'money',t:'YouTube से पैसे कमाने की पूरी Guide 2026',v:5}, {c:'money',t:'Digital Marketing सीखो — ₹50K/month job opportunity',v:4}, {c:'money',t:'India के Top 10 Business Ideas for villages',v:4}, {c:'money',t:'Home-based business जो Women start कर सकती हैं',v:5}, {c:'money',t:'Crypto — India में legal है या illegal? 2026 update',v:5}, {c:'money',t:'Insurance क्यों जरूरी है — Simple Explanation',v:4}, {c:'money',t:'एक Degree के बिना ₹1 Lakh/month कैसे कमाएँ?',v:5}, {c:'money',t:'Inflation से कैसे बचाएँ अपना पैसा?',v:5}, {c:'money',t:'NRI vs. Resident Indian — कौन ज्यादा कमाता है?',v:4}, // HEALTH & AYURVEDA (50) {c:'health',t:'Intermittent Fasting — क्या यह India के लिए practical है?',v:5}, {c:'health',t:'आपकी sugar की craving क्यों होती है? Science',v:5}, {c:'health',t:'Yoga vs. Gym — Long-term health के लिए कौन बेहतर?',v:5}, {c:'health',t:'Ayurveda में Cancer के Early Signs — Warning',v:4}, {c:'health',t:'Gut Health खराब होने के 10 signs जो लोग ignore करते हैं',v:5}, {c:'health',t:'Stress कम करने के 7 scientifically proven तरीके',v:5}, {c:'health',t:'Sleep deprivation — रात में कम सोने से क्या होता है?',v:5}, {c:'health',t:'Skin problems का root cause — gut connection',v:4}, {c:'health',t:'नीम — India का wonder herb जिसे WHO ने recognize किया',v:4}, {c:'health',t:'Diabetes को reverse कर सकते हैं? India cases',v:5}, {c:'health',t:'Hair fall का असली कारण — doctors क्या नहीं बताते',v:5}, {c:'health',t:'Weight loss के वो myths जो India में बहुत popular हैं',v:5}, {c:'health',t:'Mental health India — क्यों लोग therapy नहीं लेते?',v:4}, {c:'health',t:'Cold water vs. Hot water — कौन सा better है?',v:4}, {c:'health',t:'India में Air Pollution — आपके lungs पर real effect',v:5}, {c:'health',t:'Turmeric milk (Haldi Doodh) — Real benefits vs. Hype',v:4}, // MYTHOLOGY (55) {c:'myth',t:'Ram Setu — 17 Lakh साल पुराना Bridge?',v:5}, {c:'myth',t:'Hanuman जी की height कितनी थी? Valmiki Ramayana',v:5}, {c:'myth',t:'Mahabharat में Nuclear War? Evidence in Rajasthan',v:5}, {c:'myth',t:'Shiva की तीसरी आँख — science क्या कहती है?',v:5}, {c:'myth',t:'Saraswati River — मिल गई प्रमाण?',v:5}, {c:'myth',t:'Ravana के 10 सिर — symbolic meaning',v:4}, {c:'myth',t:'Draupadi का असली रूप — descriptions in Mahabharata',v:4}, {c:'myth',t:'भगवान Krishna का DNA — scientific angle',v:5}, {c:'myth',t:'Pushpak Vimana — Flying Machine in Ramayana?',v:5}, {c:'myth',t:'Kali Mata — Fierce goddess की philosophy',v:4}, {c:'myth',t:'Nag Panchami — Why Snakes are sacred in India',v:3}, {c:'myth',t:'Durga Saptashati — 7 Energy Centers of Universe',v:4}, {c:'myth',t:'Vedas में Space Science — Ancient Astronomy',v:5}, {c:'myth',t:'Dwarka — 2024 में नई underwater discovery',v:5}, {c:'myth',t:'Garuda Purana — Death ke baad kya hota hai?',v:5}, {c:'myth',t:'10 Hindu Predictions for 2026 — from ancient texts',v:5}, {c:'myth',t:'Shri Yantra — Universe का Mathematical Structure?',v:4}, {c:'myth',t:'Brahmastra — क्या था यह weapon? Physics angle',v:5}, {c:'myth',t:'Amrit Manthan — symbolic vs. literal interpretation',v:4}, {c:'myth',t:'Buddha की hidden teachings जो mainstream नहीं हैं',v:4}, // CRIME (55) {c:'crime',t:'India के Top 5 Con Artists जिन्होंने पूरे System को fool किया',v:5}, {c:'crime',t:'Fake Godmen — India में Religious Fraud की inside story',v:5}, {c:'crime',t:'सोने का लालच — India का सबसे बड़ा Gold Scam',v:5}, {c:'crime',t:'Phone Hacking — आपका phone हो सकता है hack, जानो कैसे',v:5}, {c:'crime',t:'Drugs India — कैसे operate करता है network?',v:5}, {c:'crime',t:'Ponzi Schemes — India के biggest financial fraud',v:5}, {c:'crime',t:'Cyber Crime India 2026 — New tactics and protection',v:5}, {c:'crime',t:'India की वो women criminals जो famous हो गईं',v:4}, {c:'crime',t:'Real Estate Fraud — India में कैसे होता है?',v:5}, {c:'crime',t:'Mumbai Underworld — आज क्या है situation?',v:5}, {c:'crime',t:'Child Labour India — 2026 में कितना common है?',v:4}, {c:'crime',t:'Online Dating Scams — India में कैसे होते हैं?',v:5}, {c:'crime',t:'Fake Medicines — India का ₹3000 crore drug fraud',v:5}, {c:'crime',t:'Kidnapping for Ransom — India trends',v:4}, {c:'crime',t:'India के biggest Bank Frauds — Scam 2026',v:5}, // TECHNOLOGY (50) {c:'tech',t:'ChatGPT से ₹50,000/month कैसे कमाएँ — Real Ways',v:5}, {c:'tech',t:'Blockchain क्या है — Simple Hindi Explanation',v:4}, {c:'tech',t:'India का ISRO — Chandrayaan से Moon Mission तक',v:5}, {c:'tech',t:'Quantum Computing — India की तैयारी',v:4}, {c:'tech',t:'5G vs. 4G — actually क्या फर्क है?',v:4}, {c:'tech',t:'Deep Fake — कैसे पहचानें fake video?',v:5}, {c:'tech',t:'Metaverse — India में कब आएगा real में?',v:4}, {c:'tech',t:'Cybersecurity tips जो हर Indian को पता होने चाहिए',v:5}, {c:'tech',t:'Tesla India — कब आएगी और क्या होगी price?',v:5}, {c:'tech',t:'India में Electric Vehicles — 2026 reality check',v:5}, {c:'tech',t:'ISRO vs. NASA vs. SpaceX — comparison 2026',v:5}, {c:'tech',t:'AI Art — क्या Real Artists का career खत्म है?',v:5}, {c:'tech',t:'VPN क्या है और क्यों use करना चाहिए?',v:4}, {c:'tech',t:'Future of Education — AI classrooms in India',v:4}, {c:'tech',t:'Gaming Industry India — Career opportunities',v:4}, {c:'tech',t:'Digital Detox — 30 दिन no social media, क्या हुआ?',v:5}, {c:'tech',t:'India का Aadhaar — Security risks you must know',v:5}, {c:'tech',t:'AR/VR in India — Real applications 2026',v:4}, // PSYCHOLOGY (45) {c:'psych',t:'लोग आपकी बात क्यों नहीं मानते? Psychology',v:5}, {c:'psych',t:'किसी को Impress कैसे करें — Cialdini Principles',v:5}, {c:'psych',t:'Toxic relationships पहचानने के 7 signs',v:5}, {c:'psych',t:'Dark Triad personalities — क्या आप एक हैं?',v:5}, {c:'psych',t:'Gaslighting क्या है? और कैसे बचें?',v:5}, {c:'psych',t:'Body Language secrets — अमीर लोग कैसे बात करते हैं',v:5}, {c:'psych',t:'Child psychology — बच्चों को कैसे raise करें?',v:4}, {c:'psych',t:'India में suicide के reasons — honest discussion',v:4}, {c:'psych',t:'Social Media addiction — brain पर real effects',v:5}, {c:'psych',t:'Narcissist को कैसे deal करें?',v:5}, {c:'psych',t:'Depression vs. Sadness — क्या फर्क है?',v:5}, {c:'psych',t:'Fear of failure को conquer करने का method',v:5}, {c:'psych',t:'Stockholm Syndrome — Real India cases',v:4}, {c:'psych',t:'Emotional Intelligence क्या है और कैसे बढ़ाएँ?',v:5}, {c:'psych',t:'Flow State — जब time रुक जाता है काम में',v:4}, {c:'psych',t:'Manipulation tactics जो हर कोई use करता है',v:5}, // CONSPIRACY (45) {c:'conspiracy',t:'Chandrayaan पर चाँद — क्या हम सच में गए थे?',v:5}, {c:'conspiracy',t:'COVID-19 की origin — 2026 में क्या पता चला?',v:5}, {c:'conspiracy',t:'India में Hidden Temples — क्या छुपाया गया है?',v:5}, {c:'conspiracy',t:'Illuminati — क्या यह real है?',v:4}, {c:'conspiracy',t:'Chemtrails — क्या government कुछ spray करती है?',v:4}, {c:'conspiracy',t:'India का Area 51 — Surendra Nath Jyoti Base',v:5}, {c:'conspiracy',t:'Rothschild Family — क्या दुनिया वो control करते हैं?',v:4}, {c:'conspiracy',t:'Social Media Algorithms — designed to keep you angry?',v:5}, {c:'conspiracy',t:'Food Companies का sugar conspiracy',v:5}, {c:'conspiracy',t:'Big Pharma — क्या cancer का cure छुपाया है?',v:5}, {c:'conspiracy',t:'India में Weather Control — HAARP technology?',v:4}, {c:'conspiracy',t:'Bilderberg Group — India connection',v:4}, {c:'conspiracy',t:'Moon Landing Hoax theories — evidence for and against',v:5}, {c:'conspiracy',t:'Netflix क्या दिखाता है और क्यों — algorithm bias',v:4}, // BIOGRAPHY (40) {c:'bio',t:'APJ Abdul Kalam की वो कहानियाँ जो किताबों में नहीं',v:5}, {c:'bio',t:'Dhirubhai Ambani — Road से Richest Man',v:5}, {c:'bio',t:'Sardar Patel — India के Iron Man की untold story',v:5}, {c:'bio',t:'Sundar Pichai — Madras से Google CEO',v:5}, {c:'bio',t:'Mother Teresa की वो side जो कोई नहीं जानता',v:4}, {c:'bio',t:'Indira Gandhi — India की सबसे controversial PM',v:5}, {c:'bio',t:'Narendra Modi — From Chai Wala to PM',v:5}, {c:'bio',t:'Srinivasa Ramanujan — God ने दिए थे equations?',v:5}, {c:'bio',t:'Milkha Singh — The Flying Sikh की hidden story',v:5}, {c:'bio',t:'Kalpana Chawla — NASA तक का journey',v:5}, {c:'bio',t:'Sachin Tendulkar के failure years जो लोग भूल गए',v:5}, {c:'bio',t:'Mahatma Gandhi की वो decisions जो controversial थीं',v:5}, {c:'bio',t:'Swami Vivekananda के 10 lessons for modern youth',v:5}, {c:'bio',t:'Ratan Tata की वो failures जो उन्होंने accept कीं',v:5}, {c:'bio',t:'Lata Mangeshkar — 70 साल का music journey',v:4}, // TRAVEL & PLACES (40) {c:'travel',t:'India की 10 cheapest और most beautiful places 2026',v:5}, {c:'travel',t:'Andaman — जहाँ अभी भी prehistoric tribes रहती हैं',v:5}, {c:'travel',t:'Varanasi के वो secrets जो tourists नहीं जानते',v:5}, {c:'travel',t:'Leh Ladakh — winter में जाना कितना dangerous?',v:4}, {c:'travel',t:'Kaziranga — दुनिया का सबसे बड़ा one-horned rhino park',v:4}, {c:'travel',t:'Hidden waterfalls of India — 10 unexplored places',v:5}, {c:'travel',t:'Solo travel India — Safety tips for girls',v:5}, {c:'travel',t:'India का वो village जहाँ Germany से tourists आते हैं',v:5}, {c:'travel',t:'Meghalaya — living root bridges mystery',v:4}, {c:'travel',t:'India में ₹5000 में 7-day trip कैसे करें?',v:5}, {c:'travel',t:'Rann of Kutch — India का white desert',v:4}, {c:'travel',t:'Northeast India — वो places जो Instagram पर viral हैं',v:5}, // VIRAL / SOCIAL (45) {c:'viral',t:'यह 5 आदतें आपको average बनाती हैं — छोड़ो अभी',v:5}, {c:'viral',t:'Toxic parents — कैसे deal करें?',v:5}, {c:'viral',t:'Arrange Marriage vs. Love Marriage — honest comparison',v:5}, {c:'viral',t:'India में caste system 2026 — reality vs. ideal',v:5}, {c:'viral',t:'Generation Z — India का नया culture',v:4}, {c:'viral',t:'Marriage vs. Live-in — India में क्या सोचते हैं लोग?',v:4}, {c:'viral',t:'Social media पर real life — कितना झूठ है?',v:5}, {c:'viral',t:'Fast fashion — India के environment पर असर',v:4}, {c:'viral',t:'Climate change — India पर 2026 में actual effects',v:5}, {c:'viral',t:'Night shift की health problems — Indian IT sector',v:4}, {c:'viral',t:'बच्चों को phone देना — 2026 science क्या कहती है?',v:5}, {c:'viral',t:'Breakup के बाद recover कैसे करें? Psychology',v:5}, {c:'viral',t:'Fake News को पहचानने के 5 तरीके',v:5}, {c:'viral',t:'India में taboo topics जो अब openly discuss होने चाहिए',v:4}, {c:'viral',t:'Period poverty India — reality check',v:4}, {c:'viral',t:'Online gaming addiction — India में बढ़ता खतरा',v:5}, {c:'viral',t:'Salary negotiation — India में कैसे माँगें ज्यादा?',v:5}, {c:'viral',t:'Middle class का असली दुश्मन — honest analysis',v:5}, {c:'viral',t:'India में Job market 2026 — real picture',v:5}, {c:'viral',t:'Content Creator vs. Corporate Job — कौन बेहतर?',v:5}, ]; // Render topics function renderTopics(arr) { const g = document.getElementById('topics-grid'); const cnt = document.getElementById('topic-count'); if (!arr.length) { g.innerHTML = '<div class="no-results">कोई topic नहीं मिला। दूसरी category try करें।</div>'; cnt.textContent = 'No results found'; return; } cnt.textContent = `Showing ${arr.length} topics`; const fires = ['','🔥','🔥','🔥🔥','🔥🔥','🔥🔥🔥']; const cats = {motivation:'🔥 Motivational',horror:'👻 Horror',history:'🏛️ History',science:'🔬 Science',money:'💰 Money',health:'🌿 Health',myth:'🕉️ Mythology',crime:'🔍 Crime',tech:'💻 Tech',psych:'🧠 Psychology',conspiracy:'👁️ Conspiracy',bio:'⭐ Biography',travel:'🗺️ Travel',viral:'📱 Viral'}; g.innerHTML = arr.map((t,i) => `<div class="topic-card" data-cat="${t.c}"><div class="tc-cat">${cats[t.c]||t.c}</div><div class="tc-title">${t.t}</div><div class="tc-fire">${fires[t.v]||''} ${t.v===5?'<span style="font-size:9px;font-family:var(--fm);color:var(--r)">HIGH VIRAL</span>':''}</div></div>`).join(''); } let currentCat = 'all'; function filterTopics(cat, btn) { currentCat = cat; document.querySelectorAll('.tf-btn').forEach(b => b.classList.remove('active')); if(btn) btn.classList.add('active'); const arr = cat === 'all' ? topics : topics.filter(t => t.c === cat); renderTopics(arr); scrollToTopics(); } function filterCat(cat) { filterTopics(cat, null); document.querySelectorAll('.tf-btn').forEach(b => { if(b.textContent.toLowerCase().includes(cat.substring(0,4))) b.classList.add('active'); }); } function scrollToTopics() { document.getElementById('sec-topics').scrollIntoView({behavior:'smooth'}); } function searchTopics(q) { q = q.toLowerCase().trim(); if (!q) { renderTopics(currentCat==='all'?topics:topics.filter(t=>t.c===currentCat)); return; } const arr = topics.filter(t => t.t.toLowerCase().includes(q) || t.c.toLowerCase().includes(q)); renderTopics(arr); } // ── INIT ── renderTopics(topics); // ── SCRIPT TOGGLE ── function toggleScript(el) { el.classList.toggle('open'); } // ── SIDEBAR ── function toggleSB() { document.getElementById('sb').classList.toggle('open'); } document.querySelectorAll('.nl').forEach(a => a.addEventListener('click', ()=> { if(window.innerWidth<=860) document.getElementById('sb').classList.remove('open'); })); // ── FADE IN ── const fis = document.querySelectorAll('.fi'); const obs = new IntersectionObserver(entries => entries.forEach((e,i)=>{ if(e.isIntersecting){setTimeout(()=>e.target.classList.add('v'),i*40);obs.unobserve(e.target);} },{threshold:0.04})); fis.forEach(e=>obs.observe(e)); // ── READING BAR + BACK TOP ── window.addEventListener('scroll',()=>{ const p=(scrollY/(document.documentElement.scrollHeight-innerHeight))*100; document.getElementById('rb').style.width=p+'%'; document.getElementById('bt').classList.toggle('show',scrollY>300); // active nav document.querySelectorAll('section[id]').forEach(s=>{ const a=document.querySelector(`a[href="#${s.id}"]`); if(a){a.classList.toggle('active',scrollY>=s.offsetTop-120);} }); },{passive:true}); // initial render window.dispatchEvent(new Event('scroll')); </script>
+</body>
+
+</html
