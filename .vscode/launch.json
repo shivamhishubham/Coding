@@ -2,6 +2,13 @@
     "version": "0.2.0",
     "configurations": [
         {
+            "type": "java",
+            "name": "App",
+            "request": "launch",
+            "mainClass": "com.workspace.App",
+            "projectName": "workspace-app"
+        },
+        {
             "name": "Debug MAYA",
             "type": "cppdbg",
             "request": "launch",
